@@ -3,17 +3,17 @@
 
 | 编号 | 名称 | 来源或机构 | 资源 |
 |---|---|---|---|
-|1|[Introduction to Generative Modelling with Flows and Diffusions: From Theory to Application in Unsupervised Anomaly Detection in Neuroimaging](<https://biomedicalimaging.org/2026/tutorials-2/>)|ISBI|[代码或项目](<https://github.com/Julian-Wyatt/AnoDDPM>) [数据或团队](<http://preprocessed-connectomes-project.org/NFB_skullstripped/>)|
-|2|[From Foundation Models to Generative Modeling in Medical Imaging: For Early Detection and Decision Support](<https://biomedicalimaging.org/2026/clinical-day/>)|ISBI||
-|3|[AI Contrast Agents – AI to Eliminate Chemical Contrast Agents in Imaging](<https://biomedicalimaging.org/2026/clinical-day/>)|ISBI||
-|10|[Multimodal, Generative, and Agentic AI for Healthcare](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI||
-|14|[Synthetic Data That Actually Helps](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI||
-|15|[From MRI or CBCT to a Usable CT](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI||
-|16|[Fusing and Rewriting Brain MRI Signals](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI||
-|17|[Reports, Retrieval, and Medical Reasoning in One Loop](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI||
-|18|[Sharper MRI from Less, Lower, and Other Modalities](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI||
-|21|[Restoring Images and Modeling Motion](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI||
-|70|[Multi-Modal Generative AI in Dynamic and Open Environment](<https://2025.ijcai.org/tutorials-3/>)|IJCAI||
+|1|[Introduction to Generative Modelling with Flows and Diffusions: From Theory to Application in Unsupervised Anomaly Detection in Neuroimaging](<https://biomedicalimaging.org/2026/tutorials-2/>)|ISBI|[代码或项目](<https://github.com/Julian-Wyatt/AnoDDPM>) [数据或团队](<http://preprocessed-connectomes-project.org/NFB_skullstripped/>) · 是|
+|2|[From Foundation Models to Generative Modeling in Medical Imaging: For Early Detection and Decision Support](<https://biomedicalimaging.org/2026/clinical-day/>)|ISBI|不适用|
+|3|[AI Contrast Agents – AI to Eliminate Chemical Contrast Agents in Imaging](<https://biomedicalimaging.org/2026/clinical-day/>)|ISBI|不适用|
+|10|[Multimodal, Generative, and Agentic AI for Healthcare](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI|不适用|
+|14|[Synthetic Data That Actually Helps](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI|不适用|
+|15|[From MRI or CBCT to a Usable CT](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI|不适用|
+|16|[Fusing and Rewriting Brain MRI Signals](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI|不适用|
+|17|[Reports, Retrieval, and Medical Reasoning in One Loop](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI|不适用|
+|18|[Sharper MRI from Less, Lower, and Other Modalities](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI|不适用|
+|21|[Restoring Images and Modeling Motion](<https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf>)|ISBI|不适用|
+|70|[Multi-Modal Generative AI in Dynamic and Open Environment](<https://2025.ijcai.org/tutorials-3/>)|IJCAI|不适用|
 |553|[Visual Generative Modeling: What&#x27;s After Diffusion?](<https://vgm-cvpr.github.io/>)|CVPR 2025||
 |554|[3rd Workshop on Generative Models for Computer Vision](<https://generative-vision.github.io/workshop-CVPR-25/>)|CVPR 2025||
 |555|[2nd GenAI Media Generation Challenge Workshop](<https://gamgc.github.io/>)|CVPR 2025||
@@ -357,5 +357,5 @@
 |893|[LQ02: Continual Learning on Graphs](<https://aaai.org/conference/aaai/aaai-25/tutorial-and-lab-list/>)|AAAI 2025||
 |894|[LQ03: Explainable Multimodal AI for Manufacturing](<https://aaai.org/conference/aaai/aaai-25/tutorial-and-lab-list/>)|AAAI 2025||
 |895|[LQ04: Financial Inclusion via AI Document Understanding](<https://aaai.org/conference/aaai/aaai-25/tutorial-and-lab-list/>)|AAAI 2025||
-|920|[The First Workshop on Medical World Models](<https://med-wm.github.io/aaai27-mwm/>)|AAAI 2027||
-|921|[Open-World Generalized Visual Generation toward Spatio-Temporal Consistency](<https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/list/>)|AAAI 2027||
+|920|[The First Workshop on Medical World Models](<https://med-wm.github.io/aaai27-mwm/>)|AAAI 2027|不适用|
+|921|[Open-World Generalized Visual Generation toward Spatio-Temporal Consistency](<https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/list/>)|AAAI 2027|不适用|

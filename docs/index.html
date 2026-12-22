@@ -16,8 +16,8 @@
 </section>
 <section id="library">
 <div class="tabs" id="tabs"></div>
-<div class="filters"><select id="year" aria-label="年份"></select><select id="venue" aria-label="会议与期刊"></select><select id="field" aria-label="研究方向"></select><label><input type="checkbox" id="code"><span id="flag">含代码或项目</span></label><button id="reset">重置</button></div>
-<div class="summary"><span id="count" aria-live="polite"></span><select id="sort" aria-label="排序"><option>年份从新到旧</option><option>原表顺序</option><option>名称 A–Z</option></select></div>
+<div class="filters"><select id="year" aria-label="年份"></select><select id="venue" aria-label="会议与期刊"></select><select id="field" aria-label="研究方向"></select><label><input type="checkbox" id="code"><span id="flag">含代码或项目</span></label><select id="status" aria-label="原表代码状态"></select><label id="dataFilter"><input type="checkbox" id="dataLink">含数据链接</label><button id="reset">重置</button></div>
+<div class="summary"><span id="count" aria-live="polite"></span><button id="export">导出全部匹配项 CSV</button><select id="sort" aria-label="排序"><option>年份从新到旧</option><option>原表顺序</option><option>名称 A–Z</option></select></div>
 <div id="results"></div><div id="pager"></div>
 </section>
 <footer>GENAI ATLAS　 /　 原表年份及机构仅供定位，引用前请查对原文。链接不代表已复现。</footer>

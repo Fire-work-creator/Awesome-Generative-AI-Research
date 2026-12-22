@@ -19,7 +19,7 @@ const paths=[
  ['可控图像与视频','关注条件控制、跨帧记忆和多镜头一致性。',[245,246,921,915,922]]
 ];
 const esc = s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const text = p=>[p.title,p.source,p.topic,p.who,p.description,p.dataset,p.role].filter(Boolean).join(' ');
+const text = p=>[p.title,p.source,p.topic,p.who,p.description,p.dataset,p.role,p.codeStatus,p.year].filter(Boolean).join(' ');
 const search = new Map(catalog.map(p=>[p,text(p).toLowerCase()]));
 const group=p=>p.source?.match(/\b(?:AAAI|ICLR|CVPR|ICCV|ECCV|MICCAI|ISBI|NeurIPS|IJCAI|ACM MM|ICML|SIGGRAPH|ACL|IEEE TPAMI|IEEE TMI|IEEE JBHI)\b/i)?.[0].toUpperCase() || p.source?.replace(/\s*20\d\d.*$/,'').slice(0,55);
 function options(el,label,values){
@@ -29,12 +29,16 @@ const works=catalog.filter(p=>kinds.slice(1,3).includes(p.kind));
 options(year,'全部年份',[...new Set(works.map(p=>p.year).filter(Boolean))].sort().reverse());
 options(venue,'全部会议与期刊',[...new Set(works.map(group).filter(Boolean))].sort());
 options(field,'全部方向',Object.keys(themes));
+const statusFilter=$('status'), dataLink=$('dataLink');
+options(statusFilter,'全部代码状态',[...new Set(works.map(p=>p.codeStatus).filter(Boolean))].sort());
+statusFilter.add(new Option('原表未填写','__empty'));
 let kind='全部', page=0;
 const size=12;
 function select(k){
   kind=k; year.value=venue.value='';code.checked=false;
   const person=k==='研究者'||k==='团队';
-  year.hidden=venue.hidden=person;
+  statusFilter.value=""; dataLink.checked=false;
+  statusFilter.hidden=$('dataFilter').hidden=year.hidden=venue.hidden=person;
   $('flag').textContent=k==='研究者'?'重点研究者':k==='团队'?'有团队链接':'含代码或项目';
   sort.selectedIndex=person?1:0;
   render();
@@ -57,10 +61,14 @@ function render(next=0){
     (kind==='全部'||p.kind===kind)&&(!year.value||p.year===year.value)&&
     (!venue.value||(works.includes(p)&&group(p)===venue.value))&&
     (!field.value||themes[field.value].test(search.get(p)))&&
+    (!dataLink.checked||(p.access?.length && works.includes(p)))&&
+    (!statusFilter.value||(p.codeStatus||'__empty')===statusFilter.value && works.includes(p))&&
     (!code.checked||(kind==='研究者'?p.focus:kind==='团队'?p.url:p.code))&&
     words.every(w=>w.startsWith('#')?p.id.toLowerCase()===w.slice(1):search.get(p).includes(w)||p.id.toLowerCase()===w));
   if(sort.selectedIndex===0)list.sort((a,b)=>(b.year||0)-(a.year||0));
   if(sort.selectedIndex===2)list.sort((a,b)=>a.title.localeCompare(b.title,'zh'));
+  $('export').disabled=!list.length;
+  $('export').onclick=()=>exportCsv(list);
   $('count').textContent='找到 '+list.length.toLocaleString('en-US')+' 条记录';
   results.innerHTML=list.slice(page*size,(page+1)*size).map(p=>
     '<button class="card" data-id="'+esc(p.id)+'"><span class="meta"><span class="tag">'+p.kind+
@@ -76,7 +84,23 @@ function render(next=0){
     $(id).onclick=()=>{render(page+offset);$('library').scrollIntoView()};
   }
 }
-for(const el of [q,year,venue,field,code,sort])el.oninput=()=>render();
+for(const el of [q,year,venue,field,code,sort,statusFilter,dataLink])el.oninput=()=>render();
+function exportCsv(list){
+  const columns={id:'编号',kind:'类型',title:'名称',year:'年份',source:'来源或机构',who:'作者或团队',
+    topic:'方向',dataset:'数据集',codeStatus:'代码状态（原表）',url:'来源链接',code:'代码或项目链接',access:'数据或团队链接'};
+  function cell(value){
+    let s=Array.isArray(value)?value.join(' | '):String(value??'');
+    if(/^\s*[=+@-]/.test(s))s="'"+s;
+    return '"'+s.replaceAll('"','""')+'"';
+  }
+  const rows=[Object.values(columns),...list.map(p=>Object.keys(columns).map(k=>p[k]))];
+  const csv=rows.map(row=>row.map(cell).join(',')).join('\r\n');
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));
+  a.download='GenAI-Atlas-'+list.length+'.csv';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+}
 function show(body){
   detail.innerHTML=body;
   if(!modal.open)modal.showModal();
@@ -87,7 +111,7 @@ function related(ids){
     '<button class="route" data-id="'+esc(p.id)+'"><small>#'+esc(p.id)+'</small>　'+esc(p.title)+'</button>').join('');
 }
 function openRecord(p){
-  const fields=[['来源 / 机构',p.source],['年份',p.year],['内容',p.description],['作者、报告人或团队',p.who],['角色',p.role],['方向',p.topic],['数据',p.dataset]];
+  const fields=[['来源 / 机构',p.source],['年份',p.year],['内容',p.description],['作者、报告人或团队',p.who],['角色',p.role],['方向',p.topic],['数据',p.dataset],['代码状态（原表）',p.codeStatus]];
   const links=[['url',p.kind==='研究者'||p.kind==='团队'?'主页':'原始来源'],['code','代码或项目'],['access',p.kind==='研究者'?'团队':'数据']];
   show('<small>'+p.kind+'　#'+esc(p.id)+'</small><h2>'+esc(p.title)+'</h2><dl>'+
     fields.filter(([,v])=>v).map(([k,v])=>'<dt>'+k+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl><div class="links">'+

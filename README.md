@@ -4,13 +4,15 @@
 
 从一个研究问题出发，找到值得对照的论文、会议报告与开源实现。重点关注医学影像合成、纵向报告生成，以及扩散和流匹配方法如何迁移到这些任务。
 
-[精读路线](guides/roadmap.md) · [2027 专题](guides/2027.md) · [复现清单](guides/reproduce.md) · [更新数据](CONTRIBUTING.md)
+[代码与数据对照表](guides/resources.md) · [精读路线](guides/roadmap.md) · [2027 专题](guides/2027.md) · [复现清单](guides/reproduce.md) · [更新数据](CONTRIBUTING.md)
 
 | 📄 [文献](guides/papers.md) | 🎤 [会议活动](guides/events.md) | 👥 [研究者](guides/people.md) | 🏛️ [实验室与团队](guides/labs.md) |
 |:---:|:---:|:---:|:---:|
 | **571** | **356** | **1,260** | **89** |
 
 [精读路线图](#routes) · [文献分布](#overview) · [会议与团队](#network) · [复现资源](#resources) · [实验设计](#study) · [检索预览](#search)
+
+**准备复现？** [查看同时有代码或项目链接和数据链接的 81 篇文献](guides/resources.md)。在离线检索页选择「文献」，勾选「含代码或项目」和「含数据链接」，再按原表代码状态缩小范围。导出 CSV 会保留全部匹配项和当前排序。项目链接不代表代码已发布。
 
 <a id="routes"></a>
 ## 从哪一篇开始读？

@@ -64,6 +64,9 @@ for r in book['文献与专题'][2:]:
     year=re.search(r'20\d\d',r[6]+' '+r[5])
     add(str(num),kind,r[1],r[5],r[2],r[4],r[3],year[0] if year else '',r[7],r[8],r[11],r[9])
 
+    if r[10]:
+        records[str(num)]['codeStatus'] = clean(r[10])
+
 def refs(s):
     return [k for k in re.findall(r'#(\d+)',s) if k in records]
 
@@ -105,5 +108,19 @@ for kind,filename in [('文献','papers'),('会议活动','events'),('研究者'
         title=esc(p['title'])
         if p.get('url'):title=f"[{title}](<{p['url'][0]}>)"
         links=' '.join(f"[{name}](<{p[k][0]}>)" for k,name in [('code','代码或项目'),('access','数据或团队')] if p.get(k))
+        if p.get('codeStatus'):
+            links = (links + ' · ' if links else '') + esc(p['codeStatus'])
         lines.append(f"|{p['id']}|{title}|{esc(p.get('source',''))}|{links}|")
     (root/'guides'/f'{filename}.md').write_text('\n'.join(lines)+'\n',encoding='utf8')
+
+paired = [p for p in data if p['kind']=='文献' and p.get('code') and p.get('access')]
+lines = ['# 同时收录代码或项目链接与数据链接的文献', '',
+         '[返回首页](../README.md) · [复现清单](reproduce.md)', '',
+         f'共 {len(paired)} 篇，按年份从新到旧排列。状态沿用调研表 K 列。项目页可能尚未发布代码，数据也可能需要申请。每类展示首个链接，完整链接见离线检索页。', '',
+         '|编号|年份|文献|代码状态|资源|','|---|---|---|---|---|']
+for p in sorted(paired,key=lambda p:p.get('year',''),reverse=True):
+    title = esc(p['title'])
+    if p.get('url'):
+        title = f"[{title}](<{p['url'][0]}>)"
+    lines.append(f"|{p['id']}|{p.get('year','')}|{title}|{esc(p.get('codeStatus','未填写'))}|[代码或项目](<{p['code'][0]}>) · [数据](<{p['access'][0]}>)|")
+(root/'guides/resources.md').write_text('\n'.join(lines)+'\n',encoding='utf8')
