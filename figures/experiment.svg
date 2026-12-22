@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="378" viewBox="0 0 900 378" font-family="Arial, Microsoft YaHei, PingFang SC, sans-serif"><title>纵向报告生成的三组对照</title>
+<rect x="0" y="0" width="900" height="378" rx="18" fill="#f3f8f6"/>
+<text x="32" y="49" fill="#10383b" font-size="27" font-weight="700" text-anchor="start">纵向报告生成的三组对照</text>
+<text x="866" y="47" fill="#456268" font-size="17" font-weight="700" text-anchor="end">GENAI  /  07</text>
+<text x="38" y="91" fill="#456268" font-size="19" font-weight="600" text-anchor="start">逐步增加输入</text>
+<text x="337" y="91" fill="#456268" font-size="19" font-weight="600" text-anchor="start">观察模型输出</text>
+<text x="632" y="91" fill="#456268" font-size="19" font-weight="600" text-anchor="start">重点检查</text>
+<rect x="27" y="108" width="253" height="73" rx="10" fill="#d9efe8"/>
+<text x="41" y="138" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">A　当前胸片</text>
+<text x="41" y="165" fill="#456268" font-size="17" font-weight="500" text-anchor="start">仅观察本次检查</text>
+<text x="289" y="152" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
+<rect x="322" y="108" width="253" height="73" rx="10" fill="#e0e8fa"/>
+<text x="336" y="138" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">当前所见</text>
+<text x="336" y="165" fill="#456268" font-size="17" font-weight="500" text-anchor="start">病灶位置与异常类型</text>
+<text x="584" y="152" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
+<rect x="617" y="108" width="253" height="73" rx="10" fill="#f8ebd4"/>
+<text x="631" y="138" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">无依据的比较</text>
+<text x="631" y="165" fill="#456268" font-size="17" font-weight="500" text-anchor="start">是否凭空声称病情好转</text>
+<rect x="27" y="194" width="253" height="73" rx="10" fill="#d9efe8"/>
+<text x="41" y="224" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">B　加入历史胸片</text>
+<text x="41" y="251" fill="#456268" font-size="17" font-weight="500" text-anchor="start">保持患者和时间顺序</text>
+<text x="289" y="238" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
+<rect x="322" y="194" width="253" height="73" rx="10" fill="#e0e8fa"/>
+<text x="336" y="224" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">变化方向</text>
+<text x="336" y="251" fill="#456268" font-size="17" font-weight="500" text-anchor="start">新增、消退或稳定</text>
+<text x="584" y="238" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
+<rect x="617" y="194" width="253" height="73" rx="10" fill="#f8ebd4"/>
+<text x="631" y="224" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">变化识别</text>
+<text x="631" y="251" fill="#456268" font-size="17" font-weight="500" text-anchor="start">是否遗漏了新病灶</text>
+<rect x="27" y="280" width="253" height="73" rx="10" fill="#d9efe8"/>
+<text x="41" y="310" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">C　再加既往报告</text>
+<text x="41" y="337" fill="#456268" font-size="17" font-weight="500" text-anchor="start">当前报告仅用于评价</text>
+<text x="289" y="324" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
+<rect x="322" y="280" width="253" height="73" rx="10" fill="#e0e8fa"/>
+<text x="336" y="310" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">证据融合</text>
+<text x="336" y="337" fill="#456268" font-size="17" font-weight="500" text-anchor="start">影像与病史是否一致</text>
+<text x="584" y="324" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
+<rect x="617" y="280" width="253" height="73" rx="10" fill="#f8ebd4"/>
+<text x="631" y="310" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">历史信息照抄</text>
+<text x="631" y="337" fill="#456268" font-size="17" font-weight="500" text-anchor="start">是否保留已消退的异常</text>
+</svg>

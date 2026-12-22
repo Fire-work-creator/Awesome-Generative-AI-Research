@@ -4,6 +4,7 @@
 
 ~~~sh
 python scripts/build.py "路径/总表.xlsx"
+python scripts/figures.py
 git diff --stat
 ~~~
 
@@ -14,3 +15,5 @@ git diff --stat
 - 生成物为 docs/catalog.js 和 guides 下 papers、events、people、labs 四个目录文件。请勿直接编辑这些文件。首页数字、截图和路线是编辑精选内容，数据变化后请一并复查。
 - 双击 docs/index.html，试查 #79 和 #920，确认链接和跨表导航。网页无网络服务依赖。方向以关键词近似匹配，统计图涵盖全部文献与活动。
 - 提交前审阅差异，确认没有内部笔记、私人联系方式、受限链接或未授权数据。脚本的基础检查不保证识别全部敏感内容。
+
+首页插图位于 figures/。运行第二条命令可从 docs/catalog.js 重建四张统计图和三张精选示意图。统计图随数据变化，路线、团队示例和实验设计由脚本中的文字维护。发布前请核对 README 中的数字、图片替代文字与最新图表。
