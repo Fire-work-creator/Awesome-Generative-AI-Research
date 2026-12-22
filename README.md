@@ -1,6 +1,8 @@
-![GenAI Atlas — Generative AI Research Index](cover.svg)
+[![GenAI Atlas — Generative AI Research Index](cover.svg)](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/)
 
 # 生成式人工智能研究图谱
+
+**[打开在线研究图谱 ↗](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/)** · [直接搜索文献与研究者](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library)
 
 从一个研究问题出发，找到值得对照的论文、会议报告与开源实现。重点关注医学影像合成、纵向报告生成，以及扩散和流匹配方法如何迁移到这些任务。
 
@@ -10,9 +12,9 @@
 |:---:|:---:|:---:|:---:|
 | **571** | **356** | **1,260** | **89** |
 
-[精读路线图](#routes) · [文献分布](#overview) · [会议与团队](#network) · [复现资源](#resources) · [实验设计](#study) · [检索预览](#search)
+[精读路线图](#routes) · [文献分布](#overview) · [会议与团队](#network) · [复现资源](#resources) · [实验设计](#study) · [在线检索](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library)
 
-**准备复现？** [查看同时有代码或项目链接和数据链接的 81 篇文献](guides/resources.md)。在离线检索页选择「文献」，勾选「含代码或项目」和「含数据链接」，再按原表代码状态缩小范围。导出 CSV 会保留全部匹配项和当前排序。项目链接不代表代码已发布。
+**准备复现？** [查看同时有代码或项目链接和数据链接的 81 篇文献](guides/resources.md)。在[在线检索页](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library)选择「文献」，勾选「含代码或项目」和「含数据链接」，再按原表代码状态缩小范围。导出 CSV 会保留全部匹配项和当前排序。项目链接不代表代码已发布。
 
 <a id="routes"></a>
 ## 从哪一篇开始读？
@@ -95,11 +97,11 @@
 <a id="search"></a>
 ## 交互式检索预览
 
-想直接查论文，可以点击上方四类目录。想组合筛选，在仓库页面点击 **Code → Download ZIP**，解压后双击 **docs/index.html**。无需安装软件，搜索和统计均在浏览器本地运行。打开原文和仓库链接需要联网。
+[点击打开在线检索页](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library)，可组合筛选、查看统计和导出 CSV。无需安装软件，搜索和统计均在浏览器本地运行。打开原文和仓库链接需要联网。
 
 按 **/** 聚焦搜索框。试试输入 **BraTS**，勾选「含代码或项目」，或输入 **#604** 查看多中心医学影像教程及相关研究者。点击「统计」查看整个资料库的方向、来源和年份分布。
 
-![网页预览](preview.png)
+[![网页预览](preview.png)](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/)
 
 ## 数据边界
 
