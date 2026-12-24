@@ -1,28 +1,125 @@
 <!doctype html>
 <html lang="zh-CN">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>生成式人工智能研究图谱 · GenAI Atlas</title>
-<link rel="stylesheet" href="style.css">
-<header><div class="wrap bar"><a class="brand" href="./index.html"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="16" cy="16" rx="14" ry="7" transform="rotate(45 16 16)"/><ellipse cx="16" cy="16" rx="14" ry="7" transform="rotate(-45 16 16)"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg> GenAI Atlas</a>
-<nav><a href="#library">资源库</a><button id="routes">阅读路线</button><button id="stats">统计</button><a class="git" href="https://github.com/Fire-work-creator/Awesome-Generative-AI-Research">GitHub ↗</a><button id="theme" aria-label="切换日夜模式">◐</button></nav></div></header>
-<main class="wrap">
-<section class="hero">
-<div class="eyebrow">RESEARCH INDEX　 /　 2027 EDITION</div>
-<h1>生成式人工智能研究图谱</h1>
-<p>从医学影像到通用生成，追踪论文与研究团队。</p>
-<div class="search"><svg width="21" height="21" stroke="currentColor" fill="none" stroke-width="2"><circle cx="9" cy="9" r="7"/><path d="M14 14L20 20"/></svg><input id="q" type="search" placeholder="搜索论文、研究者、数据集或 #编号" aria-label="全文检索"><kbd>/</kbd></div>
-<div id="hot">热门检索　</div>
-</section>
-<section id="library">
-<div class="tabs" id="tabs"></div>
-<div class="filters"><select id="year" aria-label="年份"></select><select id="venue" aria-label="会议与期刊"></select><select id="field" aria-label="研究方向"></select><label><input type="checkbox" id="code"><span id="flag">含代码或项目</span></label><select id="status" aria-label="原表代码状态"></select><label id="dataFilter"><input type="checkbox" id="dataLink">含数据链接</label><button id="reset">重置</button></div>
-<div class="summary"><span id="count" aria-live="polite"></span><button id="export">导出全部匹配项 CSV</button><select id="sort" aria-label="排序"><option>年份从新到旧</option><option>原表顺序</option><option>名称 A–Z</option></select></div>
-<div id="results"></div><div id="pager"></div>
-</section>
-<footer>GENAI ATLAS　 /　 原表年份及机构仅供定位，引用前请查对原文。链接不代表已复现。</footer>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GenAI Atlas · 生成式 AI 研究图谱</title>
+  <meta name="description" content="检索生成式 AI 的论文、会议活动、研究者和实验室。沿脑 MRI、纵向报告、扩散与流匹配及可控视频四条路线阅读，筛选代码与数据链接。">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="model.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.25"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1Z"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 7h4m5 0h9M3 17h9m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13.5A9.2 9.2 0 0 1 10.5 3 9.2 9.2 0 1 0 21 13.5Z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="m9 15 6-6M7 12l-3 3a4 4 0 0 0 5 6l4-4m-2-10 4-4a4 4 0 0 1 6 5l-4 4"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6m-4-14-2 16"/></symbol>
+  <symbol id="i-data" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></symbol>
+</svg>
+<a class="skip" href="#library">跳至资源库</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="assets/mark.svg" width="33" height="33" alt="">GenAI Atlas</a>
+    <nav id="nav" aria-label="主导航">
+      <a href="#library">资源库</a><a href="#routes">阅读路线</a><a href="#stats">数据概览</a>
+      <button id="saved">我的收藏</button>
+    </nav>
+    <div class="tools">
+      <a href="https://github.com/Fire-work-creator/Awesome-Generative-AI-Research" target="_blank" rel="noopener">GitHub <svg><use href="#i-out"/></svg></a>
+      <button id="theme" aria-label="切换深色模式"></button>
+      <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="导航菜单"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <h1>生成式 AI 研究图谱</h1>
+    <p>从医学影像到多模态生成，<span>查找论文、会议和研究团队。</span></p>
+    <form id="find" class="search" role="search">
+      <svg><use href="#i-search"/></svg>
+      <input type="search" id="search" placeholder="搜索论文、研究者、数据集或 #编号" aria-label="搜索全部资源" autocomplete="off">
+      <kbd>/</kbd><button aria-label="搜索"><svg><use href="#i-next"/></svg></button>
+    </form>
+    <div id="hot"><button>BraTS</button><button>Flow Matching</button><button>MICCAI</button><button>报告生成</button></div>
+    <div class="wave"></div>
+    <div id="numbers" aria-label="按类型浏览"></div>
+  </section>
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>资源库</h2>
+        <div class="actions">
+          <button id="paired" aria-pressed="false"><svg><use href="#i-code"/></svg>代码与数据</button>
+          <button id="export" title="导出全部匹配项"><svg><use href="#i-download"/></svg>导出 CSV</button>
+        </div>
+      </div>
+      <div class="controls">
+        <div id="tabs" aria-label="资源类型"></div>
+        <div class="secondary">
+          <label class="small-search"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="在库中搜索" aria-label="在库中搜索"></label>
+          <button id="filters" aria-expanded="false" aria-controls="panel"><svg><use href="#i-filter"/></svg>筛选<span></span></button>
+        </div>
+      </div>
+      <div id="panel" hidden>
+        <select id="year" aria-label="年份"></select><select id="venue" aria-label="会议与期刊"></select>
+        <select id="field" aria-label="研究方向"></select><select id="status" aria-label="原表代码状态"></select>
+        <label><input type="checkbox" id="code"><span id="flag">含代码或项目</span></label>
+        <label id="dataFilter"><input type="checkbox" id="dataLink">含数据链接</label>
+        <label><input type="checkbox" id="fav">仅看收藏</label>
+      </div>
+      <div class="summary">
+        <span id="count" aria-live="polite"></span><button id="reset" hidden>清除筛选</button>
+        <select id="sort" aria-label="排序"><option value="recent">年份从新到旧</option><option value="default">原表顺序</option><option value="name">名称 A–Z</option></select>
+      </div>
+      <div id="results"></div>
+      <div id="pager"></div>
+    </div>
+  </section>
+  <section id="routes" class="wrap">
+    <div class="section-head">
+      <h2>阅读路线</h2>
+      <a href="https://github.com/Fire-work-creator/Awesome-Generative-AI-Research/blob/main/guides/roadmap.md" target="_blank" rel="noopener">精读指南 <svg><use href="#i-out"/></svg></a>
+    </div>
+    <div id="paths"></div>
+  </section>
+  <section id="stats" class="wrap">
+    <div class="section-head">
+      <h2>数据概览</h2>
+      <a id="download" download><svg><use href="#i-download"/></svg>下载 SVG</a>
+    </div>
+    <div id="charts"></div>
+    <figure><div><img id="chart" loading="lazy" alt=""></div><figcaption id="caption"></figcaption></figure>
+    <a id="expand" target="_blank" rel="noopener">查看原图 <svg><use href="#i-out"/></svg></a>
+    <details id="breakdown">
+      <summary>查看文献与活动统计明细</summary>
+      <p>点击文献或活动数量可筛选对应记录。方向按全文关键词匹配，可重复计入。来源列出总数前八位，年份逐年列出。</p>
+      <div id="tables"></div>
+    </details>
+  </section>
 </main>
-<dialog id="modal"><form method="dialog"><button aria-label="关闭">×</button></form><article id="detail"></article></dialog>
-<script src="catalog.js"></script><script src="app.js"></script>
+<footer><div class="wrap">
+  <strong>GenAI Atlas</strong>
+  <p>资料整理于 2026 年 12 月 21 日。项目链接仅供查找资源，复现前请核对代码、许可和数据访问条件。</p>
+  <p>收藏和外观设置保存在当前浏览器中。检索与导出在本地完成。</p>
+  <div><a href="https://github.com/Fire-work-creator/Awesome-Generative-AI-Research/issues">反馈与更正</a><a href="https://github.com/Fire-work-creator/Awesome-Generative-AI-Research/blob/main/CONTRIBUTING.md">参与维护</a><a href="#top">回到顶部 ↑</a></div>
+</div></footer>
+<dialog id="modal" aria-labelledby="dialogTitle">
+  <div class="dialog-bar"><button id="back">‹ 返回</button><button id="close" aria-label="关闭"><svg><use href="#i-close"/></svg></button></div>
+  <article id="detail"></article>
+</dialog>
+<div id="notice" role="status"></div>
+</body>
 </html>
-

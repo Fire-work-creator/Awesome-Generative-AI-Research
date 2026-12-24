@@ -1,52 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="464" viewBox="0 0 900 464" font-family="Arial, Microsoft YaHei, PingFang SC, sans-serif"><title>四条精读路线</title>
-<rect x="0" y="0" width="900" height="464" rx="18" fill="#f3f8f6"/>
-<text x="32" y="49" fill="#10383b" font-size="27" font-weight="700" text-anchor="start">四条精读路线</text>
-<text x="866" y="47" fill="#456268" font-size="17" font-weight="700" text-anchor="end">GENAI  /  01</text>
-<text x="38" y="91" fill="#456268" font-size="19" font-weight="600" text-anchor="start">基础问题</text>
-<text x="337" y="91" fill="#456268" font-size="19" font-weight="600" text-anchor="start">对照方法</text>
-<text x="632" y="91" fill="#456268" font-size="19" font-weight="600" text-anchor="start">延伸阅读</text>
-<rect x="27" y="108" width="253" height="73" rx="10" fill="#d9efe8"/>
-<text x="41" y="138" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">MRI 序列补全</text>
-<text x="41" y="165" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#403　回归基线</text>
-<text x="289" y="152" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="322" y="108" width="253" height="73" rx="10" fill="#e0e8fa"/>
-<text x="336" y="138" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">DiffM4RI</text>
-<text x="336" y="165" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#79　潜空间补全</text>
-<text x="584" y="152" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="617" y="108" width="253" height="73" rx="10" fill="#f8ebd4"/>
-<text x="631" y="138" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">D2Diff</text>
-<text x="631" y="165" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#446　双域扩散</text>
-<rect x="27" y="194" width="253" height="73" rx="10" fill="#d9efe8"/>
-<text x="41" y="224" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">纵向报告生成</text>
-<text x="41" y="251" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#83　图文对齐</text>
-<text x="289" y="238" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="322" y="194" width="253" height="73" rx="10" fill="#e0e8fa"/>
-<text x="336" y="224" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">STRIVE</text>
-<text x="336" y="251" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#899　时序推理与核查</text>
-<text x="584" y="238" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="617" y="194" width="253" height="73" rx="10" fill="#f8ebd4"/>
-<text x="631" y="224" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">RACE</text>
-<text x="631" y="251" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#900　证据可靠性</text>
-<rect x="27" y="280" width="253" height="73" rx="10" fill="#d9efe8"/>
-<text x="41" y="310" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">扩散与流匹配</text>
-<text x="41" y="337" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#409　DDIM</text>
-<text x="289" y="324" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="322" y="280" width="253" height="73" rx="10" fill="#e0e8fa"/>
-<text x="336" y="310" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">Flow Matching</text>
-<text x="336" y="337" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#413　速度场学习</text>
-<text x="584" y="324" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="617" y="280" width="253" height="73" rx="10" fill="#f8ebd4"/>
-<text x="631" y="310" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">LIST</text>
-<text x="631" y="337" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#901　自适应时间步</text>
-<rect x="27" y="366" width="253" height="73" rx="10" fill="#d9efe8"/>
-<text x="41" y="396" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">可控图像与视频</text>
-<text x="41" y="423" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#245　条件控制</text>
-<text x="289" y="410" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="322" y="366" width="253" height="73" rx="10" fill="#e0e8fa"/>
-<text x="336" y="396" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">FadeMem</text>
-<text x="336" y="423" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#915　长视频记忆</text>
-<text x="584" y="410" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="617" y="366" width="253" height="73" rx="10" fill="#f8ebd4"/>
-<text x="631" y="396" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">MoviEdit</text>
-<text x="631" y="423" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#922　多镜头编辑</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="409" viewBox="0 0 1000 409" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" fill="#000000" role="img" aria-labelledby="title">
+<title id="title">四条精读路线与论文编号</title>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<path d="M18 10L982 10" stroke="#000000" stroke-width="2.6"/>
+<text x="28" y="51" text-anchor="start" font-size="27" font-weight="700">研究问题</text>
+<text x="327" y="51" text-anchor="middle" font-size="27" font-weight="700">基础方法</text>
+<text x="592" y="51" text-anchor="middle" font-size="27" font-weight="700">方法对照</text>
+<text x="855" y="51" text-anchor="middle" font-size="27" font-weight="700">延伸阅读</text>
+<path d="M18 71L982 71" stroke="#344355" stroke-width="2"/>
+<path d="M18 394L982 394" stroke="#000000" stroke-width="2.6"/>
+<text x="28" y="122" text-anchor="start" font-size="25" font-weight="700">脑 MRI 补全</text>
+<text x="327" y="111" text-anchor="middle" font-size="25" font-weight="700">回归基线</text>
+<text x="327" y="138" text-anchor="middle" font-size="23" font-weight="400">#403</text>
+<text x="592" y="111" text-anchor="middle" font-size="25" font-weight="700">DiffM4RI</text>
+<text x="592" y="138" text-anchor="middle" font-size="23" font-weight="400">#79</text>
+<text x="855" y="111" text-anchor="middle" font-size="25" font-weight="700">D2Diff</text>
+<text x="855" y="138" text-anchor="middle" font-size="23" font-weight="400">#446</text>
+<path d="M440 113L477 113" stroke="#344355" stroke-width="2"/>
+<path d="M467 107l12 6-12 6Z" fill="#344355"/>
+<path d="M704 113L741 113" stroke="#344355" stroke-width="2"/>
+<path d="M731 107l12 6-12 6Z" fill="#344355"/>
+<text x="28" y="201" text-anchor="start" font-size="25" font-weight="700">纵向报告生成</text>
+<text x="327" y="190" text-anchor="middle" font-size="25" font-weight="700">RIHA</text>
+<text x="327" y="217" text-anchor="middle" font-size="23" font-weight="400">#83</text>
+<text x="592" y="190" text-anchor="middle" font-size="25" font-weight="700">STRIVE</text>
+<text x="592" y="217" text-anchor="middle" font-size="23" font-weight="400">#899</text>
+<text x="855" y="190" text-anchor="middle" font-size="25" font-weight="700">RACE</text>
+<text x="855" y="217" text-anchor="middle" font-size="23" font-weight="400">#900</text>
+<path d="M440 192L477 192" stroke="#344355" stroke-width="2"/>
+<path d="M467 186l12 6-12 6Z" fill="#344355"/>
+<path d="M704 192L741 192" stroke="#344355" stroke-width="2"/>
+<path d="M731 186l12 6-12 6Z" fill="#344355"/>
+<text x="28" y="280" text-anchor="start" font-size="25" font-weight="700">扩散与流匹配</text>
+<text x="327" y="269" text-anchor="middle" font-size="25" font-weight="700">DDIM</text>
+<text x="327" y="296" text-anchor="middle" font-size="23" font-weight="400">#409</text>
+<text x="592" y="269" text-anchor="middle" font-size="25" font-weight="700">Flow Matching</text>
+<text x="592" y="296" text-anchor="middle" font-size="23" font-weight="400">#413</text>
+<text x="855" y="269" text-anchor="middle" font-size="25" font-weight="700">LIST</text>
+<text x="855" y="296" text-anchor="middle" font-size="23" font-weight="400">#901</text>
+<path d="M440 271L477 271" stroke="#344355" stroke-width="2"/>
+<path d="M467 265l12 6-12 6Z" fill="#344355"/>
+<path d="M704 271L741 271" stroke="#344355" stroke-width="2"/>
+<path d="M731 265l12 6-12 6Z" fill="#344355"/>
+<text x="28" y="359" text-anchor="start" font-size="25" font-weight="700">可控图像与视频</text>
+<text x="327" y="348" text-anchor="middle" font-size="25" font-weight="700">ControlNet</text>
+<text x="327" y="375" text-anchor="middle" font-size="23" font-weight="400">#245</text>
+<text x="592" y="348" text-anchor="middle" font-size="25" font-weight="700">FadeMem</text>
+<text x="592" y="375" text-anchor="middle" font-size="23" font-weight="400">#915</text>
+<text x="855" y="348" text-anchor="middle" font-size="25" font-weight="700">MoviEdit</text>
+<text x="855" y="375" text-anchor="middle" font-size="23" font-weight="400">#922</text>
+<path d="M440 350L477 350" stroke="#344355" stroke-width="2"/>
+<path d="M467 344l12 6-12 6Z" fill="#344355"/>
+<path d="M704 350L741 350" stroke="#344355" stroke-width="2"/>
+<path d="M731 344l12 6-12 6Z" fill="#344355"/>
 </svg>

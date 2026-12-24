@@ -1,52 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="464" viewBox="0 0 900 464" font-family="Arial, Microsoft YaHei, PingFang SC, sans-serif"><title>从专题追踪研究团队</title>
-<rect x="0" y="0" width="900" height="464" rx="18" fill="#f3f8f6"/>
-<text x="32" y="49" fill="#10383b" font-size="27" font-weight="700" text-anchor="start">从专题追踪研究团队</text>
-<text x="866" y="47" fill="#456268" font-size="17" font-weight="700" text-anchor="end">GENAI  /  05</text>
-<text x="38" y="91" fill="#456268" font-size="19" font-weight="600" text-anchor="start">会议与编号</text>
-<text x="337" y="91" fill="#456268" font-size="19" font-weight="600" text-anchor="start">相关研究者</text>
-<text x="632" y="91" fill="#456268" font-size="19" font-weight="600" text-anchor="start">团队与研究线索</text>
-<rect x="27" y="108" width="253" height="73" rx="10" fill="#d9efe8"/>
-<text x="41" y="138" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">ISBI 2025</text>
-<text x="41" y="165" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#604　多中心影像协调</text>
-<text x="289" y="152" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="322" y="108" width="253" height="73" rx="10" fill="#e0e8fa"/>
-<text x="336" y="138" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">Mingxia Liu</text>
-<text x="336" y="165" fill="#456268" font-size="17" font-weight="500" text-anchor="start">UNC Chapel Hill</text>
-<text x="584" y="152" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="617" y="108" width="253" height="73" rx="10" fill="#f8ebd4"/>
-<text x="631" y="138" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">Mingxia Liu 研究组</text>
-<text x="631" y="165" fill="#456268" font-size="17" font-weight="500" text-anchor="start">跨中心 MRI 协调</text>
-<rect x="27" y="194" width="253" height="73" rx="10" fill="#d9efe8"/>
-<text x="41" y="224" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">MICCAI 2025</text>
-<text x="41" y="251" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#727　DGM4MICCAI</text>
-<text x="289" y="238" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="322" y="194" width="253" height="73" rx="10" fill="#e0e8fa"/>
-<text x="336" y="224" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">Yixuan Yuan</text>
-<text x="336" y="251" fill="#456268" font-size="17" font-weight="500" text-anchor="start">香港中文大学</text>
-<text x="584" y="238" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="617" y="194" width="253" height="73" rx="10" fill="#f8ebd4"/>
-<text x="631" y="224" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">AIM Group</text>
-<text x="631" y="251" fill="#456268" font-size="17" font-weight="500" text-anchor="start">医学分割与生成</text>
-<rect x="27" y="280" width="253" height="73" rx="10" fill="#d9efe8"/>
-<text x="41" y="310" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">CVPR 2026</text>
-<text x="41" y="337" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#803　扩散模型加速</text>
-<text x="289" y="324" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="322" y="280" width="253" height="73" rx="10" fill="#e0e8fa"/>
-<text x="336" y="310" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">Arash Vahdat</text>
-<text x="336" y="337" fill="#456268" font-size="17" font-weight="500" text-anchor="start">NVIDIA Research</text>
-<text x="584" y="324" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="617" y="280" width="253" height="73" rx="10" fill="#f8ebd4"/>
-<text x="631" y="310" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">GenAIR</text>
-<text x="631" y="337" fill="#456268" font-size="17" font-weight="500" text-anchor="start">少步生成与推理效率</text>
-<rect x="27" y="366" width="253" height="73" rx="10" fill="#d9efe8"/>
-<text x="41" y="396" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">ICLR 2027</text>
-<text x="41" y="423" fill="#456268" font-size="17" font-weight="500" text-anchor="start">#925　图像重建与生成</text>
-<text x="289" y="410" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="322" y="366" width="253" height="73" rx="10" fill="#e0e8fa"/>
-<text x="336" y="396" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">Jong Chul Ye</text>
-<text x="336" y="423" fill="#456268" font-size="17" font-weight="500" text-anchor="start">KAIST</text>
-<text x="584" y="410" fill="#456268" font-size="24" font-weight="500" text-anchor="start">→</text>
-<rect x="617" y="366" width="253" height="73" rx="10" fill="#f8ebd4"/>
-<text x="631" y="396" fill="#10383b" font-size="21" font-weight="700" text-anchor="start">BISPL</text>
-<text x="631" y="423" fill="#456268" font-size="17" font-weight="500" text-anchor="start">表示学习与图像重建</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="396" viewBox="0 0 1000 396" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" fill="#000000" role="img" aria-labelledby="title">
+<title id="title">论文与会议、研究者及团队的关联示例</title>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<path d="M18 10L982 10" stroke="#000000" stroke-width="2.6"/>
+<text x="30" y="51" text-anchor="start" font-size="27" font-weight="700">论文或活动</text>
+<text x="484" y="51" text-anchor="middle" font-size="27" font-weight="700">相关研究者</text>
+<text x="757" y="51" text-anchor="start" font-size="27" font-weight="700">研究团队</text>
+<path d="M18 71L982 71" stroke="#344355" stroke-width="2"/>
+<path d="M18 381L982 381" stroke="#000000" stroke-width="2.6"/>
+<text x="30" y="122" text-anchor="start" font-size="25" font-weight="700">ISBI 2025</text>
+<text x="278" y="122" text-anchor="end" font-size="24" font-weight="400">#604</text>
+<path d="M303 113L367 113" stroke="#344355" stroke-width="2"/>
+<circle cx="303" cy="113" r="7" fill="#AAC4DD" stroke="#344355" stroke-width="2"/>
+<circle cx="367" cy="113" r="7" fill="#AAC4DD" stroke="#344355" stroke-width="2"/>
+<path d="M606 113L727 113" stroke="#344355" stroke-width="2"/>
+<circle cx="606" cy="113" r="7" fill="#D8A3A3" stroke="#344355" stroke-width="2"/>
+<circle cx="727" cy="113" r="7" fill="#D8A3A3" stroke="#344355" stroke-width="2"/>
+<text x="484" y="122" text-anchor="middle" font-size="26" font-weight="400">Mingxia Liu</text>
+<text x="757" y="122" text-anchor="start" font-size="26" font-weight="700">UNC · Liu Lab</text>
+<text x="30" y="197" text-anchor="start" font-size="25" font-weight="700">MICCAI 2025</text>
+<text x="278" y="197" text-anchor="end" font-size="24" font-weight="400">#727</text>
+<path d="M303 188L367 188" stroke="#344355" stroke-width="2"/>
+<circle cx="303" cy="188" r="7" fill="#AAC4DD" stroke="#344355" stroke-width="2"/>
+<circle cx="367" cy="188" r="7" fill="#AAC4DD" stroke="#344355" stroke-width="2"/>
+<path d="M606 188L727 188" stroke="#344355" stroke-width="2"/>
+<circle cx="606" cy="188" r="7" fill="#D8A3A3" stroke="#344355" stroke-width="2"/>
+<circle cx="727" cy="188" r="7" fill="#D8A3A3" stroke="#344355" stroke-width="2"/>
+<text x="484" y="197" text-anchor="middle" font-size="26" font-weight="400">Yixuan Yuan</text>
+<text x="757" y="197" text-anchor="start" font-size="26" font-weight="700">CUHK · AIM</text>
+<text x="30" y="272" text-anchor="start" font-size="25" font-weight="700">CVPR 2026</text>
+<text x="278" y="272" text-anchor="end" font-size="24" font-weight="400">#803</text>
+<path d="M303 263L367 263" stroke="#344355" stroke-width="2"/>
+<circle cx="303" cy="263" r="7" fill="#AAC4DD" stroke="#344355" stroke-width="2"/>
+<circle cx="367" cy="263" r="7" fill="#AAC4DD" stroke="#344355" stroke-width="2"/>
+<path d="M606 263L727 263" stroke="#344355" stroke-width="2"/>
+<circle cx="606" cy="263" r="7" fill="#D8A3A3" stroke="#344355" stroke-width="2"/>
+<circle cx="727" cy="263" r="7" fill="#D8A3A3" stroke="#344355" stroke-width="2"/>
+<text x="484" y="272" text-anchor="middle" font-size="26" font-weight="400">Arash Vahdat</text>
+<text x="757" y="272" text-anchor="start" font-size="26" font-weight="700">NVIDIA · GenAIR</text>
+<text x="30" y="347" text-anchor="start" font-size="25" font-weight="700">ICLR 2027</text>
+<text x="278" y="347" text-anchor="end" font-size="24" font-weight="400">#925</text>
+<path d="M303 338L367 338" stroke="#344355" stroke-width="2"/>
+<circle cx="303" cy="338" r="7" fill="#AAC4DD" stroke="#344355" stroke-width="2"/>
+<circle cx="367" cy="338" r="7" fill="#AAC4DD" stroke="#344355" stroke-width="2"/>
+<path d="M606 338L727 338" stroke="#344355" stroke-width="2"/>
+<circle cx="606" cy="338" r="7" fill="#D8A3A3" stroke="#344355" stroke-width="2"/>
+<circle cx="727" cy="338" r="7" fill="#D8A3A3" stroke="#344355" stroke-width="2"/>
+<text x="484" y="347" text-anchor="middle" font-size="26" font-weight="400">Jong Chul Ye</text>
+<text x="757" y="347" text-anchor="start" font-size="26" font-weight="700">KAIST · BISPL</text>
 </svg>

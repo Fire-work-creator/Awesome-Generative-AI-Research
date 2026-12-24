@@ -1,138 +1,341 @@
+'use strict';
 const $ = id => document.getElementById(id);
-const [tabs,q,year,venue,field,code,sort,results,modal,detail] =
-  'tabs q year venue field code sort results modal detail'.split(' ').map($);
-const index = new Map(catalog.map(p=>[p.id,p]));
-const kinds = ['全部','文献','会议活动','研究者','团队'];
-const themes = {
-  '医学影像':/医学|临床|medical|clinical|MRI|radiolog|CT\b|chest|X-ray|pathology|ultrasound|healthcare/i,
-  '扩散模型':/diffusion|扩散|DDPM|DDIM/i,
-  '流匹配':/flow matching|流匹配|rectified flow/i,
-  '三维生成':/3D|三维|volumetric/i,
-  '视频与时序':/视频|video|longitudinal|temporal|纵向/i,
-  '多模态':/多模态|跨模态|multi.modal|multimodal|cross.modal|vision.language/i,
-  '报告生成':/报告生成|report generation|radiology report/i
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const icon = name => '<svg aria-hidden="true"><use href="#i-' + name + '"/></svg>';
+const format = value => value.toLocaleString('en-US');
+const size = 9;
+const filters = ['year','venue','field','status','code','dataLink','fav'];
+const modal = $('modal');
+const detail = $('detail');
+const storage = {
+  get(key, fallback) {
+    try { return JSON.parse(localStorage.getItem('atlas.' + key)) ?? fallback; }
+    catch { return fallback; }
+  },
+  set(key, value) {
+    try { localStorage.setItem('atlas.' + key, JSON.stringify(value)); return true; }
+    catch { return false; }
+  }
 };
-const paths=[
- ['缺失序列与脑 MRI','先比较回归与生成式补全，再看多中心差异是否影响病灶边界。',[604,403,79,446,445]],
- ['纵向放射学报告','从评价基准到历史证据，区分新增、消退和稳定三类描述。',[75,83,899,900,920]],
- ['从扩散到流匹配','先读采样与速度场，再比较少步方法的误差与实际耗时。',[409,410,413,624,803,901]],
- ['可控图像与视频','关注条件控制、跨帧记忆和多镜头一致性。',[245,246,921,915,922]]
-];
-const esc = s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const text = p=>[p.title,p.source,p.topic,p.who,p.description,p.dataset,p.role,p.codeStatus,p.year].filter(Boolean).join(' ');
-const search = new Map(catalog.map(p=>[p,text(p).toLowerCase()]));
-const group=p=>p.source?.match(/\b(?:AAAI|ICLR|CVPR|ICCV|ECCV|MICCAI|ISBI|NeurIPS|IJCAI|ACM MM|ICML|SIGGRAPH|ACL|IEEE TPAMI|IEEE TMI|IEEE JBHI)\b/i)?.[0].toUpperCase() || p.source?.replace(/\s*20\d\d.*$/,'').slice(0,55);
-function options(el,label,values){
-  el.innerHTML='<option value="">'+label+'</option>'+values.map(v=>'<option>'+esc(v)+'</option>').join('');
+const favorites = new Set(storage.get('saved', []));
+let state = {...defaults};
+let entries = [];
+let timer;
+function notify(text) {
+  clearTimeout(timer);
+  (modal.open ? modal : document.body).append($('notice'));
+  $('notice').textContent = text;
+  timer = setTimeout(() => { $('notice').textContent = ''; }, 2000);
 }
-const works=catalog.filter(p=>kinds.slice(1,3).includes(p.kind));
-options(year,'全部年份',[...new Set(works.map(p=>p.year).filter(Boolean))].sort().reverse());
-options(venue,'全部会议与期刊',[...new Set(works.map(group).filter(Boolean))].sort());
-options(field,'全部方向',Object.keys(themes));
-const statusFilter=$('status'), dataLink=$('dataLink');
-options(statusFilter,'全部代码状态',[...new Set(works.map(p=>p.codeStatus).filter(Boolean))].sort());
-statusFilter.add(new Option('原表未填写','__empty'));
-let kind='全部', page=0;
-const size=12;
-function select(k){
-  kind=k; year.value=venue.value='';code.checked=false;
-  const person=k==='研究者'||k==='团队';
-  statusFilter.value=""; dataLink.checked=false;
-  statusFilter.hidden=$('dataFilter').hidden=year.hidden=venue.hidden=person;
-  $('flag').textContent=k==='研究者'?'重点研究者':k==='团队'?'有团队链接':'含代码或项目';
-  sort.selectedIndex=person?1:0;
-  render();
+function theme(dark) {
+  document.documentElement.classList.toggle('dark', dark);
+  $('theme').innerHTML = icon(dark ? 'sun' : 'moon');
+  $('theme').setAttribute('aria-label', dark ? '切换浅色模式' : '切换深色模式');
+  document.querySelector('meta[name=theme-color]').content = dark ? '#101013' : '#ffffff';
 }
-for(const k of kinds){
-  const b=document.createElement('button');
-  b.innerHTML=k+'<em>'+catalog.filter(p=>k==='全部'||p.kind===k).length.toLocaleString('en-US')+'</em>';
-  b.onclick=()=>select(k);tabs.append(b);
+theme(storage.get('dark', false));
+$('theme').onclick = () => {
+  theme(!document.documentElement.classList.contains('dark'));
+  storage.set('dark', document.documentElement.classList.contains('dark'));
+};
+function menu(open) {
+  $('menu').setAttribute('aria-expanded', String(open));
+  $('nav').classList.toggle('open', open);
+  $('menu').innerHTML = icon(open ? 'close' : 'menu');
 }
-function reset(term=''){q.value=term;field.value='';select('全部')}
-$('reset').onclick=()=>reset();
-for(const v of ['MRI','Flow Matching','MICCAI','AAAI 2027']){
-  const b=document.createElement('button');b.textContent=v;b.onclick=()=>reset(v);$('hot').append(b);
+$('menu').onclick = () => menu(!$('nav').classList.contains('open'));
+function options(id, label, values) {
+  $(id).add(new Option(label, ''));
+  for (const value of values) $(id).add(new Option(value, value));
 }
-function render(next=0){
-  page=next;
-  [...tabs.children].forEach((el,i)=>el.classList.toggle('active',kinds[i]===kind));
-  const words=q.value.trim().toLowerCase().split(/\s+/);
-  const list=catalog.filter(p=>
-    (kind==='全部'||p.kind===kind)&&(!year.value||p.year===year.value)&&
-    (!venue.value||(works.includes(p)&&group(p)===venue.value))&&
-    (!field.value||themes[field.value].test(search.get(p)))&&
-    (!dataLink.checked||(p.access?.length && works.includes(p)))&&
-    (!statusFilter.value||(p.codeStatus||'__empty')===statusFilter.value && works.includes(p))&&
-    (!code.checked||(kind==='研究者'?p.focus:kind==='团队'?p.url:p.code))&&
-    words.every(w=>w.startsWith('#')?p.id.toLowerCase()===w.slice(1):search.get(p).includes(w)||p.id.toLowerCase()===w));
-  if(sort.selectedIndex===0)list.sort((a,b)=>(b.year||0)-(a.year||0));
-  if(sort.selectedIndex===2)list.sort((a,b)=>a.title.localeCompare(b.title,'zh'));
-  $('export').disabled=!list.length;
-  $('export').onclick=()=>exportCsv(list);
-  $('count').textContent='找到 '+list.length.toLocaleString('en-US')+' 条记录';
-  results.innerHTML=list.slice(page*size,(page+1)*size).map(p=>
-    '<button class="card" data-id="'+esc(p.id)+'"><span class="meta"><span class="tag">'+p.kind+
-    '</span><span>'+esc([p.source,p.source?.includes(p.year)?'':p.year].filter(Boolean).join(' · '))+
-    '</span><span class="id">#'+esc(p.id)+'</span></span><strong>'+esc(p.title)+
-    '</strong><span class="sub">'+esc(p.description||p.who||p.topic||'暂无摘要')+
-    '</span><span class="bottom"><span>'+esc(p.code?'〈/〉 代码或项目':p.focus?'重点研究者':(p.topic||p.role||'查看详情').slice(0,26))+
-    '</span><span>↗</span></span></button>').join('')||'<p>没有匹配的记录。可以减少关键词或重置筛选。</p>';
-  const pages=Math.ceil(list.length/size);
-  $('pager').innerHTML=pages>1?'<button id="prev">上一页</button>'+(page+1)+' / '+pages+'<button id="next">下一页</button>':'';
-  if(pages>1)for(const [id,offset] of [['prev',-1],['next',1]]){
-    $(id).disabled=page+offset<0||page+offset>=pages;
-    $(id).onclick=()=>{render(page+offset);$('library').scrollIntoView()};
-  }
-}
-for(const el of [q,year,venue,field,code,sort,statusFilter,dataLink])el.oninput=()=>render();
-function exportCsv(list){
-  const columns={id:'编号',kind:'类型',title:'名称',year:'年份',source:'来源或机构',who:'作者或团队',
-    topic:'方向',dataset:'数据集',codeStatus:'代码状态（原表）',url:'来源链接',code:'代码或项目链接',access:'数据或团队链接'};
-  function cell(value){
-    let s=Array.isArray(value)?value.join(' | '):String(value??'');
-    if(/^\s*[=+@-]/.test(s))s="'"+s;
-    return '"'+s.replaceAll('"','""')+'"';
-  }
-  const rows=[Object.values(columns),...list.map(p=>Object.keys(columns).map(k=>p[k]))];
-  const csv=rows.map(row=>row.map(cell).join(',')).join('\r\n');
-  const a=document.createElement('a');
-  a.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));
-  a.download='GenAI-Atlas-'+list.length+'.csv';
-  a.click();
-  setTimeout(()=>URL.revokeObjectURL(a.href),10000);
-}
-function show(body){
-  detail.innerHTML=body;
-  if(!modal.open)modal.showModal();
-  modal.scrollTop=0;
-}
-function related(ids){
-  return ids.map(id=>index.get(String(id))).filter(Boolean).map(p=>
-    '<button class="route" data-id="'+esc(p.id)+'"><small>#'+esc(p.id)+'</small>　'+esc(p.title)+'</button>').join('');
-}
-function openRecord(p){
-  const fields=[['来源 / 机构',p.source],['年份',p.year],['内容',p.description],['作者、报告人或团队',p.who],['角色',p.role],['方向',p.topic],['数据',p.dataset],['代码状态（原表）',p.codeStatus]];
-  const links=[['url',p.kind==='研究者'||p.kind==='团队'?'主页':'原始来源'],['code','代码或项目'],['access',p.kind==='研究者'?'团队':'数据']];
-  show('<small>'+p.kind+'　#'+esc(p.id)+'</small><h2>'+esc(p.title)+'</h2><dl>'+
-    fields.filter(([,v])=>v).map(([k,v])=>'<dt>'+k+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl><div class="links">'+
-    links.map(([key,label])=>(p[key]||[]).map((url,i)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+label+(i?' '+(i+1):'')+' ↗</a>').join('')).join('')+
-    '</div>'+(p.refs?.length?'<h3>相关条目</h3>'+related(p.refs):''));
-}
-document.addEventListener('click',e=>{
-  const b=e.target.closest('[data-id]');if(b)openRecord(index.get(b.dataset.id));
-  if(e.target===modal)modal.close();
+const distinct = fn => [...new Set(works.map(fn).filter(Boolean))].sort();
+options('year', '全部年份', distinct(p => p.year).reverse());
+options('venue', '会议与期刊', distinct(p => venues.get(p)));
+options('field', '研究方向', Object.keys(themes));
+options('status', '代码状态', distinct(p => p.codeStatus));
+$('status').add(new Option('原表未填写', '__empty'));
+kinds.forEach((kind, i) => {
+  const type = typeKey[i];
+  const b = document.createElement('button');
+  b.textContent = kind;
+  b.dataset.type = type;
+  b.onclick = () => update({type, year:'', venue:'', status:'', code:false, dataLink:false,
+    sort:i > 2 ? 'default' : 'recent'});
+  $('tabs').append(b);
+  if (!i) return;
+  const n = document.createElement('button');
+  n.innerHTML = '<strong>' + format(catalog.filter(p => p.kind === kind).length) +
+    '</strong><span>' + ['','论文','会议活动','研究者','实验室与团队'][i] + icon('chevron') + '</span>';
+  n.onclick = () => enter({type});
+  $('numbers').append(n);
 });
-$('routes').onclick=()=>show('<h2>四条阅读路线</h2>'+paths.map(([title,hint,ids])=>'<h3>'+title+'</h3><p>'+hint+'</p>'+related(ids)).join(''));
-$('stats').onclick=()=>{
-  function chart(title,labels,fn){
-    const values=labels.map(l=>[l,works.filter(p=>fn(p,l)).length]).sort((a,b)=>b[1]-a[1]);
-    return '<h3>'+title+'</h3>'+values.slice(0,8).map(([l,n])=>'<div>'+esc(l)+'　'+n+'<progress value="'+n+'" max="'+values[0][1]+'"></progress></div>').join('');
+
+function panel(open) {
+  $('panel').hidden = !open;
+  $('filters').setAttribute('aria-expanded', String(open));
+}
+function saveButton(p, full = false) {
+  const saved = favorites.has(p.id);
+  const text = saved ? '取消收藏' : '收藏';
+  return '<button class="' + (full ? 'full-save' : 'save') + '" data-save="' + esc(p.id) +
+    '" aria-label="' + text + ' #' + esc(p.id) + '" title="' + text + '" aria-pressed="' + saved +
+    '">' + icon('star') + (full ? (saved ? '已收藏' : '收藏') : '') + '</button>';
+}
+function card(p) {
+  const source = [p.source,p.source?.includes(p.year) ? '' : p.year].filter(Boolean).join(' · ');
+  const foot = [
+    p.code ? icon('code') + '代码或项目' : '',
+    p.access && p.kind !== '研究者' ? icon('data') + '数据' : '',
+    p.focus ? '重点研究者' : ''
+  ].filter(Boolean);
+  return '<article class="card"><div class="meta"><span>' + esc(p.kind) + '</span><span>' + esc(source) +
+    '</span>' + saveButton(p) + '</div><h3><button data-id="' + esc(p.id) + '">' + esc(p.title) +
+    '</button></h3><p>' + esc(p.description || p.who || p.topic) + '</p><div class="card-foot"><span>#' +
+    esc(p.id) + '</span>' + foot.map(v => '<span>' + v + '</span>').join('') + icon('next') + '</div></article>';
+}
+function paginate(pages) {
+  const nav = $('pager');
+  nav.replaceChildren();
+  if (pages <= 1) return;
+  function add(n, label, title) {
+    const b = document.createElement('button');
+    b.textContent = label;
+    b.setAttribute('aria-label', title);
+    if (n === state.page) b.setAttribute('aria-current', 'page');
+    b.disabled = n < 1 || n > pages;
+    b.onclick = () => { update({page:n}); $('library').scrollIntoView(); };
+    nav.append(b);
   }
-  show('<h2>文献与活动分布</h2><p>共 '+works.length+' 条。年份取原表时间或来源中的首个年份，方向按关键词匹配，可重叠。</p>'+
-    chart('研究方向',Object.keys(themes),(p,l)=>themes[l].test(search.get(p)))+
-    chart('来源前八位',[...new Set(works.map(group).filter(Boolean))],(p,l)=>group(p)===l)+
-    chart('年份分布',[...new Set(works.map(p=>p.year).filter(Boolean))],(p,l)=>p.year===l));
+  add(state.page-1, '‹', '上一页');
+  let prev = 0;
+  for (let n = 1; n <= pages; n++) {
+    if (n !== 1 && n !== pages && Math.abs(n-state.page) > 1) continue;
+    if (n > prev + 1) nav.append('…');
+    add(n, n, '第 ' + n + ' 页');
+    prev = n;
+  }
+  add(state.page+1, '›', '下一页');
+}
+function render() {
+  for (const tab of $('tabs').children) tab.setAttribute('aria-pressed', tab.dataset.type === state.type);
+  for (const k of ['year','venue','status','dataFilter']) $(k).hidden = isPerson(state);
+  $('flag').textContent = state.type === 'people' ? '重点研究者' : state.type === 'labs' ? '有团队链接' : '含代码或项目';
+  for (const k of [...filters,'q','sort']) {
+    const prop = typeof defaults[k] === 'boolean' ? 'checked' : 'value';
+    if ($(k)[prop] !== state[k]) $(k)[prop] = state[k];
+  }
+  $('search').value = state.q;
+  entries = matches(state, favorites);
+  const pages = Math.ceil(entries.length / size);
+  state.page = Math.min(state.page, Math.max(pages, 1));
+  const active = filters.filter(key => state[key]).length;
+  $('filters').querySelector('span').textContent = active || '';
+  $('paired').setAttribute('aria-pressed', paired());
+  $('count').textContent = (state.fav ? '已收藏 ' : '共 ') + format(entries.length) + ' 条记录';
+  $('reset').hidden = !(active || state.q || state.type !== 'all');
+  $('export').disabled = !entries.length;
+  $('results').innerHTML = entries.slice((state.page-1)*size,state.page*size).map(card).join('') ||
+    '<div class="empty"><h3>' + (state.fav && !favorites.size ? '还没有收藏' : '没有匹配的记录') +
+    '</h3><p>' + (state.fav && !favorites.size ? '点击条目右上角的书签，就能把它保存在这里。' : '试试减少关键词，或清除当前筛选。') +
+    '</p><button id="all">浏览全部资源 ' + icon('next') + '</button></div>';
+  if ($('all')) $('all').onclick = () => enter();
+  paginate(pages);
+}
+// Hash parameters work both on GitHub Pages and when opening index.html directly.
+function libraryURL() {
+  const params = new URLSearchParams();
+  for (const [k,v] of Object.entries(defaults)) {
+    if (state[k] !== v) params.set(k, state[k] === true ? '1' : state[k]);
+  }
+  return '#library' + (params.size ? '?' + params : '');
+}
+function update(patch, push = false) {
+  state = {...state, page:1, ...patch};
+  render();
+  history[push ? 'pushState' : 'replaceState'](null, '', libraryURL());
+}
+function enter(patch = {}) {
+  panel(filters.some(k => patch[k]));
+  update({...defaults, ...patch}, true);
+  $('library').scrollIntoView();
+}
+const paired = () => state.type === 'papers' && state.code && state.dataLink;
+$('find').onsubmit = e => { e.preventDefault(); $('search').blur(); enter({q:$('search').value.trim()}); };
+for (const b of $('hot').children) b.onclick = () => enter({q:b.textContent});
+$('saved').onclick = () => enter({fav:true});
+$('filters').onclick = () => panel($('panel').hidden);
+$('paired').onclick = () => {
+  const on = !paired();
+  update({type:'papers', code:on, dataLink:on, status:''});
+  panel(on);
 };
-$('theme').onclick=()=>document.documentElement.classList.toggle('dark');
-document.onkeydown=e=>{if(e.key==='/'&&!modal.open&&document.activeElement!==q){e.preventDefault();q.focus()}};
+$('reset').onclick = () => { panel(false); update(defaults); };
+$('export').onclick = () => exportCsv(entries);
+for (const k of [...filters,'q','sort']) {
+  $(k).oninput = () => update({[k]:$(k).type === 'checkbox' ? $(k).checked : $(k).value});
+}
+
+function toggleSave(id) {
+  if (favorites.has(id)) favorites.delete(id);
+  else favorites.add(id);
+  const persisted = storage.set('saved',[...favorites]);
+  if (state.fav) {
+    render();
+    history.replaceState(null,'',libraryURL());
+  }
+  for (const b of document.querySelectorAll('[data-save]')) {
+    if (b.dataset.save === id) b.outerHTML = saveButton(index.get(id), b.classList.contains('full-save'));
+  }
+  notify(persisted ? (favorites.has(id) ? '已加入我的收藏' : '已取消收藏') : '浏览器已禁用本地保存，仅在本页生效');
+}
+function related(ids) {
+  return [...ids].map(id => index.get(String(id))).filter(Boolean).map(p =>
+    '<button class="related" data-id="' + esc(p.id) + '"><small>#' + esc(p.id) + '</small>' +
+    esc(p.title) + icon('chevron') + '</button>').join('');
+}
+function record(p) {
+  const fields = [['来源 / 机构',p.source],['年份',p.year],['作者或团队',p.who],['角色',p.role],
+    ['方向',p.topic],['数据集',p.dataset],['代码状态',p.codeStatus]];
+  const resources = [['url',['研究者','团队'].includes(p.kind) ? '主页' : '原始来源'],
+    ['code','代码或项目'],['access',p.kind === '研究者' ? '团队' : '数据']];
+  const anchors = resources.map(([key,label]) => (p[key] || []).filter(url => /^https?:\/\//i.test(url))
+    .map((url,i) => '<a target="_blank" rel="noopener noreferrer" href="' + esc(url) + '">' +
+      label + (i ? ' '+(i+1) : '') + icon('out') + '</a>').join('')).join('');
+  const refs = links.get(p.id);
+  return '<span class="kind">' + esc(p.kind) + ' · #' + esc(p.id) + '</span><h2 id="dialogTitle">' +
+    esc(p.title) + '</h2>' + (p.description ? '<p>' + esc(p.description) + '</p>' : '') +
+    '<div class="record-tools">' + saveButton(p,true) + '<button id="copy">' + icon('link') +
+    '复制链接</button></div><dl>' + fields.filter(([,v]) => v).map(([k,v]) =>
+      '<dt>' + k + '</dt><dd>' + esc(v) + '</dd>').join('') + '</dl><div class="links">' + anchors +
+    '</div>' + (refs.size ? '<h3>相关条目</h3>' + related(refs) : '');
+}
+function reading(i) {
+  const [title,question,ids,description] = paths[i];
+  return '<span class="kind">阅读路线 0' + (i+1) + '</span><h2 id="dialogTitle">' +
+    title + '</h2><h3>' + question + '</h3><p>' + description + '</p>' + related(ids);
+}
+$('paths').innerHTML = paths.map(([title,question],i) =>
+  '<button class="path" data-path="' + i + '"><img loading="lazy" alt="" src="assets/route-' + i +
+  '.svg"><small>0' + (i+1) + '</small><strong>' + title + '</strong><span>' + question +
+  '</span>' + icon('next') + '</button>').join('');
+function chart(i) {
+  const [title,name,note] = charts[i];
+  const url = 'figures/' + name + '.svg';
+  $('chart').classList.remove('zoom');
+  $('chart').parentNode.scrollLeft = 0;
+  $('chart').src = $('download').href = $('expand').href = url;
+  $('chart').alt = title + '。' + note;
+  $('caption').textContent = note;
+  [...$('charts').children].forEach((b,j) => b.setAttribute('aria-pressed', i === j));
+}
+charts.forEach(([title],i) => {
+  const b = document.createElement('button');
+  b.textContent = title;
+  b.onclick = () => chart(i);
+  $('charts').append(b);
+});
+chart(0);
+$('chart').onclick = () => {
+  if (matchMedia('(max-width:640px)').matches) $('chart').classList.toggle('zoom');
+};
+function placeholder() {
+  $('search').placeholder = innerWidth < 380 ? '搜索论文、作者或 #编号' : '搜索论文、研究者、数据集或 #编号';
+}
+placeholder();
+window.addEventListener('resize', placeholder);
+
+// Show both counts and corresponding filters for the original full-text statistics.
+function breakdown(title, key, labels, limit) {
+  const rows = labels.map(value => {
+    const counts = ['papers','events'].map(type => matches({...defaults,type,[key]:value}, favorites).length);
+    return {value,counts,total:counts[0]+counts[1]};
+  });
+  if (key !== 'year') rows.sort((a,b) => b.total - a.total);
+  const table = document.createElement('table');
+  table.innerHTML = '<thead><tr><th>' + title + '</th><th>文献</th><th>活动</th><th>合计</th></tr></thead><tbody>' +
+    rows.slice(0,limit).map(({value,counts,total}) => '<tr><th scope="row">' + esc(value) + '</th>' +
+    counts.map((n,i) => '<td><button data-filter="' + esc(value) + '" data-type="' +
+      (i ? 'events' : 'papers') + '">' + n + '</button></td>').join('') +
+    '<td>' + total + '</td></tr>').join('') + '</tbody>';
+  table.onclick = e => {
+    const b = e.target.closest('button');
+    if (b) enter({[key]:b.dataset.filter, type:b.dataset.type || 'all'});
+  };
+  $('tables').append(table);
+}
+$('breakdown').ontoggle = () => {
+  if (!$('breakdown').open || $('tables').childElementCount) return;
+  breakdown('研究方向','field',Object.keys(themes));
+  breakdown('来源','venue',distinct(p => venues.get(p)),8);
+  breakdown('年份','year',distinct(p => p.year).reverse());
+};
+
+let stack = [];
+function openPage(key, push = true) {
+  if (!modal.open) stack = [];
+  if (push) stack.push(key);
+  detail.innerHTML = typeof key === 'number' ? reading(key) : record(index.get(key));
+  $('back').hidden = stack.length < 2;
+  if (!modal.open) modal.showModal();
+  $('close').focus({preventScroll:true});
+  modal.scrollTop = 0;
+  if ($('copy')) $('copy').onclick = async () => {
+    const base = location.protocol === 'file:' ? 'https://fire-work-creator.github.io/Awesome-Generative-AI-Research/' : location.href.split('#')[0];
+    const url = base + '#record/' + encodeURIComponent(key);
+    try { await navigator.clipboard.writeText(url); notify('链接已复制'); }
+    catch { window.prompt('复制条目链接', url); }
+  };
+}
+$('back').onclick = () => { stack.pop(); openPage(stack.at(-1),false); };
+$('close').onclick = () => modal.close();
+modal.onclose = () => {
+  $('notice').textContent = '';
+  document.body.append($('notice'));
+  if (location.hash.startsWith('#record/')) history.replaceState(null, '', '#library');
+};
+document.addEventListener('click', e => {
+  if (!e.composedPath().includes($('menu')) && $('nav').classList.contains('open')) menu(false);
+  const b = e.target.closest('[data-id],[data-path],[data-save]');
+  if (b?.dataset.id) openPage(b.dataset.id);
+  else if (b?.dataset.path) openPage(Number(b.dataset.path));
+  else if (b?.dataset.save) toggleSave(b.dataset.save);
+  if (e.target === modal) {
+    const r = modal.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) modal.close();
+  }
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') menu(false);
+  if (e.key === '/' && !modal.open && !e.metaKey && !e.ctrlKey && !e.altKey && !e.target.matches('input,select')) {
+    e.preventDefault();
+    $('library').scrollIntoView();
+    $('q').focus({preventScroll:true});
+  }
+});
+function route() {
+  const [key,query] = location.hash.slice(1).split('?');
+  if (modal.open) modal.close();
+  if (key === 'record' || key.startsWith('record/')) {
+    const id = key.slice(7);
+    $('library').scrollIntoView();
+    if (index.has(id)) openPage(id);
+    else notify('没有找到该编号');
+  } else if (key === 'library') {
+    const params = new URLSearchParams(query);
+    state = {...defaults};
+    for (const [k,v] of Object.entries(defaults)) {
+      if (!params.has(k)) continue;
+      const val = params.get(k);
+      if (k === 'type' && !typeKey.includes(val)) continue;
+      if ($(k)?.tagName === 'SELECT' && ![...$(k).options].some(o => o.value === val)) continue;
+      state[k] = typeof v === 'boolean' ? val === '1' : k === 'page' ? Math.max(1,parseInt(val,10)||1) : val;
+    }
+    if (isPerson(state)) Object.assign(state,{year:'',venue:'',status:'',dataLink:false});
+    panel(filters.some(k => state[k]));
+    render();
+    $('library').scrollIntoView();
+  } else if (['stats','routes','top'].includes(key)) $(key).scrollIntoView();
+}
+window.addEventListener('hashchange', route);
 render();
+route();

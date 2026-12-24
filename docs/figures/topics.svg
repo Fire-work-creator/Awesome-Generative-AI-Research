@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="522" viewBox="0 0 1000 522" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" fill="#000000" role="img" aria-labelledby="title">
+<title id="title">各研究方向的文献与项目链接</title>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="22" y="43" text-anchor="start" font-size="26" font-weight="700">研究方向</text>
+<rect x="267.00" y="21.00" width="26.00" height="22.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
+<text x="305" y="42" text-anchor="start" font-size="27" font-weight="400">全部文献</text>
+<rect x="470.00" y="21.00" width="26.00" height="22.00" fill="#3A6FB0" stroke="#344355" stroke-width="1.5"/>
+<text x="508" y="42" text-anchor="start" font-size="27" font-weight="400">其中有代码或项目链接</text>
+<text x="967" y="43" text-anchor="end" font-size="24" font-weight="700">项目 / 全部</text>
+<text x="22" y="100" text-anchor="start" font-size="26" font-weight="400">扩散模型</text>
+<rect x="232.00" y="77.00" width="535.00" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
+<rect x="232.00" y="77.00" width="150.26" height="28.00" fill="#3A6FB0" stroke="#344355" stroke-width="1.5"/>
+<text x="873" y="100" text-anchor="end" font-size="26" font-weight="700">66</text>
+<text x="890" y="100" text-anchor="middle" font-size="25" font-weight="400">/</text>
+<text x="967" y="100" text-anchor="end" font-size="26" font-weight="400">235</text>
+<text x="22" y="155" text-anchor="start" font-size="26" font-weight="400">医学与临床</text>
+<rect x="232.00" y="132.00" width="528.17" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
+<rect x="232.00" y="132.00" width="88.79" height="28.00" fill="#3A6FB0" stroke="#344355" stroke-width="1.5"/>
+<text x="873" y="155" text-anchor="end" font-size="26" font-weight="700">39</text>
+<text x="890" y="155" text-anchor="middle" font-size="25" font-weight="400">/</text>
+<text x="967" y="155" text-anchor="end" font-size="26" font-weight="400">232</text>
+<text x="22" y="210" text-anchor="start" font-size="26" font-weight="400">多模态与跨模态</text>
+<rect x="232.00" y="187.00" width="307.34" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
+<rect x="232.00" y="187.00" width="122.94" height="28.00" fill="#3A6FB0" stroke="#344355" stroke-width="1.5"/>
+<text x="873" y="210" text-anchor="end" font-size="26" font-weight="700">54</text>
+<text x="890" y="210" text-anchor="middle" font-size="25" font-weight="400">/</text>
+<text x="967" y="210" text-anchor="end" font-size="26" font-weight="400">135</text>
+<text x="22" y="265" text-anchor="start" font-size="26" font-weight="400">视频</text>
+<rect x="232.00" y="242.00" width="220.83" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
+<rect x="232.00" y="242.00" width="72.85" height="28.00" fill="#3A6FB0" stroke="#344355" stroke-width="1.5"/>
+<text x="873" y="265" text-anchor="end" font-size="26" font-weight="700">32</text>
+<text x="890" y="265" text-anchor="middle" font-size="25" font-weight="400">/</text>
+<text x="967" y="265" text-anchor="end" font-size="26" font-weight="400">97</text>
+<text x="22" y="320" text-anchor="start" font-size="26" font-weight="400">MRI</text>
+<rect x="232.00" y="297.00" width="134.32" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
+<rect x="232.00" y="297.00" width="25.04" height="28.00" fill="#3A6FB0" stroke="#344355" stroke-width="1.5"/>
+<text x="873" y="320" text-anchor="end" font-size="26" font-weight="700">11</text>
+<text x="890" y="320" text-anchor="middle" font-size="25" font-weight="400">/</text>
+<text x="967" y="320" text-anchor="end" font-size="26" font-weight="400">59</text>
+<text x="22" y="375" text-anchor="start" font-size="26" font-weight="400">报告生成</text>
+<rect x="232.00" y="352.00" width="77.40" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
+<rect x="232.00" y="352.00" width="25.04" height="28.00" fill="#3A6FB0" stroke="#344355" stroke-width="1.5"/>
+<text x="873" y="375" text-anchor="end" font-size="26" font-weight="700">11</text>
+<text x="890" y="375" text-anchor="middle" font-size="25" font-weight="400">/</text>
+<text x="967" y="375" text-anchor="end" font-size="26" font-weight="400">34</text>
+<text x="22" y="430" text-anchor="start" font-size="26" font-weight="400">三维生成与分析</text>
+<rect x="232.00" y="407.00" width="77.40" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
+<rect x="232.00" y="407.00" width="25.04" height="28.00" fill="#3A6FB0" stroke="#344355" stroke-width="1.5"/>
+<text x="873" y="430" text-anchor="end" font-size="26" font-weight="700">11</text>
+<text x="890" y="430" text-anchor="middle" font-size="25" font-weight="400">/</text>
+<text x="967" y="430" text-anchor="end" font-size="26" font-weight="400">34</text>
+<text x="22" y="485" text-anchor="start" font-size="26" font-weight="400">流匹配</text>
+<rect x="232.00" y="462.00" width="50.09" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
+<rect x="232.00" y="462.00" width="18.21" height="28.00" fill="#3A6FB0" stroke="#344355" stroke-width="1.5"/>
+<text x="873" y="485" text-anchor="end" font-size="26" font-weight="700">8</text>
+<text x="890" y="485" text-anchor="middle" font-size="25" font-weight="400">/</text>
+<text x="967" y="485" text-anchor="end" font-size="26" font-weight="400">22</text>
+<path d="M232 66L232 500" stroke="#344355" stroke-width="2"/>
+</svg>

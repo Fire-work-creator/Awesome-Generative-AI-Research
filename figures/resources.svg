@@ -1,25 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="342" viewBox="0 0 900 342" font-family="Arial, Microsoft YaHei, PingFang SC, sans-serif"><title>代码、项目与数据链接覆盖率</title>
-<rect x="0" y="0" width="900" height="342" rx="18" fill="#092f35"/>
-<text x="32" y="49" fill="white" font-size="27" font-weight="700" text-anchor="start">代码、项目与数据链接覆盖率</text>
-<text x="866" y="47" fill="#9ce9cd" font-size="17" font-weight="700" text-anchor="end">GENAI  /  06</text>
-<rect x="36" y="85" width="114.45709281961472" height="54" rx="5" fill="#8debcc"/>
-<text x="94.72854640980736" y="120" fill="#10383b" font-size="22" font-weight="700" text-anchor="middle">81</text>
-<rect x="38" y="181" width="18" height="18" rx="4" fill="#8debcc"/>
-<text x="71" y="197" fill="white" font-size="21" font-weight="500" text-anchor="start">项目和数据均有链接</text>
-<text x="401" y="197" fill="#8debcc" font-size="23" font-weight="700" text-anchor="end">14.2%</text>
-<rect x="153.45709281961473" y="85" width="89.80560420315237" height="54" rx="5" fill="#89c9ed"/>
-<text x="199.85989492119091" y="120" fill="#10383b" font-size="22" font-weight="700" text-anchor="middle">64</text>
-<rect x="463" y="181" width="18" height="18" rx="4" fill="#89c9ed"/>
-<text x="496" y="197" fill="white" font-size="21" font-weight="500" text-anchor="start">仅有代码或项目链接</text>
-<text x="826" y="197" fill="#89c9ed" font-size="23" font-weight="700" text-anchor="end">11.2%</text>
-<rect x="246.2626970227671" y="85" width="62.25394045534151" height="54" rx="5" fill="#ffc777"/>
-<text x="278.88966725043787" y="120" fill="#10383b" font-size="22" font-weight="700" text-anchor="middle">45</text>
-<rect x="38" y="259" width="18" height="18" rx="4" fill="#ffc777"/>
-<text x="71" y="275" fill="white" font-size="21" font-weight="500" text-anchor="start">仅有数据链接</text>
-<text x="401" y="275" fill="#ffc777" font-size="23" font-weight="700" text-anchor="end">7.9%</text>
-<rect x="311.5166374781086" y="85" width="549.4833625218914" height="54" rx="5" fill="#55747a"/>
-<text x="587.7583187390543" y="120" fill="white" font-size="22" font-weight="700" text-anchor="middle">381</text>
-<rect x="463" y="259" width="18" height="18" rx="4" fill="#55747a"/>
-<text x="496" y="275" fill="white" font-size="21" font-weight="500" text-anchor="start">两类链接均未收录</text>
-<text x="826" y="275" fill="white" font-size="23" font-weight="700" text-anchor="end">66.7%</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" fill="#000000" role="img" aria-labelledby="title">
+<title id="title">文献的代码、项目与数据链接覆盖</title>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<path d="M18 10L982 10" stroke="#000000" stroke-width="2.6"/>
+<text x="32" y="51" text-anchor="start" font-size="27" font-weight="700">资源类型</text>
+<text x="484" y="51" text-anchor="middle" font-size="27" font-weight="700">文献分布</text>
+<text x="795" y="51" text-anchor="end" font-size="27" font-weight="700">篇数</text>
+<text x="957" y="51" text-anchor="end" font-size="27" font-weight="700">占比</text>
+<path d="M18 71L982 71" stroke="#344355" stroke-width="2"/>
+<path d="M18 325L982 325" stroke="#000000" stroke-width="2.6"/>
+<text x="32" y="116" text-anchor="start" font-size="26" font-weight="400">项目与数据均有</text>
+<rect x="267.00" y="93.00" width="91.42" height="28.00" fill="#3A6FB0" stroke="#344355" stroke-width="1.5"/>
+<text x="795" y="116" text-anchor="end" font-size="27" font-weight="700">81</text>
+<text x="957" y="116" text-anchor="end" font-size="27" font-weight="400">14.2%</text>
+<text x="32" y="177" text-anchor="start" font-size="26" font-weight="400">仅代码或项目</text>
+<rect x="267.00" y="154.00" width="72.23" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
+<text x="795" y="177" text-anchor="end" font-size="27" font-weight="700">64</text>
+<text x="957" y="177" text-anchor="end" font-size="27" font-weight="400">11.2%</text>
+<text x="32" y="238" text-anchor="start" font-size="26" font-weight="400">仅数据</text>
+<rect x="267.00" y="215.00" width="50.79" height="28.00" fill="#D8A3A3" stroke="#344355" stroke-width="1.5"/>
+<text x="795" y="238" text-anchor="end" font-size="27" font-weight="700">45</text>
+<text x="957" y="238" text-anchor="end" font-size="27" font-weight="400">7.9%</text>
+<text x="32" y="299" text-anchor="start" font-size="26" font-weight="400">均未收录</text>
+<rect x="267.00" y="276.00" width="430.00" height="28.00" fill="#E2E7EB" stroke="#344355" stroke-width="1.5"/>
+<text x="795" y="299" text-anchor="end" font-size="27" font-weight="700">381</text>
+<text x="957" y="299" text-anchor="end" font-size="27" font-weight="400">66.7%</text>
+<path d="M267 83L267 312" stroke="#344355" stroke-width="2"/>
 </svg>

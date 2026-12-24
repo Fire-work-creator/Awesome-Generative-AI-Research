@@ -1,0 +1,23 @@
+name: Check atlas
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check data, navigation and search
+        run: |
+          python3 scripts/check.py
+          node --check docs/app.js
+          node scripts/check-search.cjs
+      - name: Verify generated figures and counts
+        run: |
+          python3 scripts/refresh.py
+          git diff --exit-code

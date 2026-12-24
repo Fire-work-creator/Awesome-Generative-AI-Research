@@ -1,112 +1,123 @@
-[![GenAI Atlas — Generative AI Research Index](cover.svg)](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/)
+[![GenAI Atlas · 生成式 AI 研究图谱](cover.svg)](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/)
 
-# 生成式人工智能研究图谱
+<p align="center">
+  <a href="https://fire-work-creator.github.io/Awesome-Generative-AI-Research/"><strong>打开研究图谱 ↗</strong></a>　·　
+  <a href="https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library">搜索资源</a>　·　
+  <a href="guides/roadmap.md">精读指南</a>　·　
+  <a href="guides/2027.md">2027 专题</a>　·　
+  <a href="README.en.md">English</a>
+</p>
 
-**[打开在线研究图谱 ↗](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/)** · [直接搜索文献与研究者](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library)
+**GenAI Atlas** 收录生成式 AI 论文、会议活动与研究团队，重点关注医学影像合成、纵向报告生成，以及扩散模型和流匹配在这些任务中的应用。
 
-从一个研究问题出发，找到值得对照的论文、会议报告与开源实现。重点关注医学影像合成、纵向报告生成，以及扩散和流匹配方法如何迁移到这些任务。
-
-[代码与数据对照表](guides/resources.md) · [精读路线](guides/roadmap.md) · [2027 专题](guides/2027.md) · [复现清单](guides/reproduce.md) · [更新数据](CONTRIBUTING.md)
-
-| 📄 [文献](guides/papers.md) | 🎤 [会议活动](guides/events.md) | 👥 [研究者](guides/people.md) | 🏛️ [实验室与团队](guides/labs.md) |
-|:---:|:---:|:---:|:---:|
+<!-- counts -->
+| [文献](guides/papers.md) | [会议活动](guides/events.md) | [研究者](guides/people.md) | [实验室与团队](guides/labs.md) |
+| :---: | :---: | :---: | :---: |
 | **571** | **356** | **1,260** | **89** |
+<!-- /counts -->
 
-[精读路线图](#routes) · [文献分布](#overview) · [会议与团队](#network) · [复现资源](#resources) · [实验设计](#study) · [在线检索](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library)
+<a id="search"></a>
+## 从一个问题开始
 
-**准备复现？** [查看同时有代码或项目链接和数据链接的 81 篇文献](guides/resources.md)。在[在线检索页](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library)选择「文献」，勾选「含代码或项目」和「含数据链接」，再按原表代码状态缩小范围。导出 CSV 会保留全部匹配项和当前排序。项目链接不代表代码已发布。
+| 我想…… | 直接打开 |
+|:---|:---|
+| 找同一数据集上的方法 | [BraTS 论文](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?type=papers&q=BraTS) · [Longitudinal-MIMIC](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?q=Longitudinal-MIMIC) |
+| 挑一篇论文复现 | [同时含项目与数据链接的论文](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?type=papers&code=1&dataLink=1) · [复现记录模板](guides/reproduce.md) |
+| 按会议查找报告 | [MICCAI 活动](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?type=events&venue=MICCAI) · [AAAI 2027](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?year=2027&venue=AAAI) |
+| 认识一个研究组 | [多中心影像教程](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/604) → [Mingxia Liu](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/P0049) → [UNC 研究组](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/L046) |
+
+按 **/** 聚焦搜索框，输入 `#79` 可精确查找 [DiffM4RI](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/79)。复制地址栏链接可分享当前筛选，打开条目可复制单篇链接。**导出 CSV** 包含所有匹配记录，保留当前排序。收藏仅保存在当前浏览器。
+
+<details>
+<summary>查看网站预览与离线用法</summary>
+
+[![GenAI Atlas 资源库界面](preview.png)](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library)
+
+下载仓库并解压，双击 <code>docs/index.html</code> 即可离线检索、查看统计和导出 CSV。访问原文、项目、数据集和研究组主页需要联网。
+
+</details>
 
 <a id="routes"></a>
-## 从哪一篇开始读？
+## 四条精读路线
 
-每行是一条独立的阅读路径。横向读，先理解任务，再比较方法。图中的编号对应论文库和会议索引，网页输入 `#79` 可直接找到 DiffM4RI。
+每条路线从左向右阅读。图中编号沿用调研记录，[精读指南](guides/roadmap.md)列出了完整的阅读顺序和实验建议。
 
-![四条阅读路线，从 MRI 序列补全、报告生成、扩散与流匹配到可控视频，每条串联三篇论文](figures/routes.svg)
+![脑 MRI 补全、纵向报告、扩散与流匹配、可控图像与视频的论文阅读顺序](figures/routes.svg)
 
-| 路线 | 从哪里读起 | 读完应能回答 |
-|---|---|---|
-| 01 · [脑 MRI 序列补全](guides/roadmap.md#mri) | [DiffM4RI](https://ieeexplore.ieee.org/document/11038944/) | 合成结果是否保留病灶边界？ |
-| 02 · [纵向报告生成](guides/roadmap.md#reports) | [STRIVE](https://arxiv.org/abs/2608.24237) 与 [RACE](https://arxiv.org/abs/2612.19564) | 如何区分真实变化与历史报告照抄？ |
-| 03 · [扩散与流匹配](guides/roadmap.md#flow) | [Flow Matching](https://arxiv.org/abs/2210.02747) 与 [NeurIPS 教程](https://neurips.cc/virtual/2024/tutorial/99531) | 如何公平比较推理速度和重建误差？ |
-| 04 · [可控图像与视频](guides/roadmap.md#video) | [AAAI 2027 教程 TQ12](https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/list/) | 减少跨帧漂移时，如何保留必要的变化？ |
-
-<a id="overview"></a>
-## 这批文献覆盖了什么？
-
-**2024–2026 年共收录 493 篇文献，占 571 篇的 86.3%。** 2025 年的会议活动特别集中，包含拆分整理的教程、研讨会和报告。2027 年仍是定向增补，柱高只反映本库收录量。
-
-![年度分组柱状图。2025 年收录 226 篇文献、229 项活动，2026 年收录 172 篇文献、69 项活动](figures/years.svg)
-
-### 哪些方向能直接找到项目？
-
-扩散模型相关的 235 篇文献中，66 篇附有代码或项目入口。多模态与跨模态方向有 54 篇提供入口。想找可以动手验证的工作，可以先从这两组开始。
-
-![方向分布和项目链接数量。扩散模型 235 篇、医学与临床 232 篇、多模态与跨模态 135 篇](figures/topics.svg)
-
-> 按文献题名、中文要点与主题中的中英文关键词匹配。同一篇论文可同时属于多个方向。右侧数字是左侧文献的子集。网页全文检索还覆盖作者、机构和数据集等字段，结果可能更多。
-
-<a id="network"></a>
-## 找论文、听报告，分别看哪些会议？
-
-想找医学影像方法，可以先看 **ISBI 的 86 篇论文**。想顺着议程找报告人，可以先看 **MICCAI 的 98 项活动**。AAAI 的 100 项活动也包含通用人工智能议题，适合跨方向检索。
-
-![十个会议系列按文献与活动总量排序，绿色为文献，蓝色为活动。AAAI 共 144 条，MICCAI 共 132 条，ISBI 共 102 条](figures/venues.svg)
-
-按来源字段中的会议简称合并不同届次。图中 0 表示当前目录没有对应记录。期刊和预印本来源未列入本图。
-
-### 从一场报告找到一条研究线索
-
-![四条关联示例，ISBI 与 Mingxia Liu 研究组、MICCAI 与 AIM Group、CVPR 与 GenAIR、ICLR 与 BISPL](figures/network.svg)
-
-| 公开入口 | 可以带着什么问题去看？ |
-|---|---|
-| [UNC · Mingxia Liu 研究组](https://mingxia.web.unc.edu/) | 不同中心的扫描差异，会不会改变模型对病灶的判断？ |
-| [香港中文大学 · AIM Group](https://github.com/CUHK-AIM-Group) | 能否用下游分割结果，检查生成模型是否保留了细小结构？ |
-| [NVIDIA · GenAIR](https://research.nvidia.com/labs/genair/) | 减少采样步骤后，速度提升和细节损失分别有多大？ |
-| [KAIST · BISPL](https://bispl-website.github.io/news/2026-12-17-eleven-papers-iclr-2027/) | 表示空间、特征损失和噪声优化分别影响哪些阶段？ |
-
-前三行由专题追踪关联人员，最后一行由论文作者追踪实验室。关联人员可能是讲者、组织者或共同作者。
+| 方向 | 建议对照 | 阅读时关注 |
+|:---|:---|:---|
+| [脑 MRI 序列补全](guides/roadmap.md#mri) | [DiffM4RI](https://ieeexplore.ieee.org/document/11038944/) 与 [D2Diff](https://github.com/sanuwanihewa/D2Diff) | 整体相似度提高时，小病灶的边界还清晰吗？ |
+| [纵向报告生成](guides/roadmap.md#reports) | [STRIVE](https://arxiv.org/abs/2608.24237) 与 [RACE](https://arxiv.org/abs/2612.19564) | 模型能否区分真实变化和历史报告中的旧结论？ |
+| [扩散与流匹配](guides/roadmap.md#flow) | [Flow Matching](https://arxiv.org/abs/2210.02747) 与 [LIST](https://github.com/Dugehude/LIST) | 如何在同一设备上比较推理耗时和重建误差？ |
+| [可控图像与视频](guides/roadmap.md#video) | [FadeMem](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/915) 与 [MoviEdit](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/922) | 跨镜头时，哪些内容应保持一致，哪些需要变化？ |
 
 <a id="resources"></a>
-## 哪些论文可以开始复现？
+## 代码与数据
 
-**145 篇有代码或项目链接，126 篇有数据链接，其中 81 篇两者都有。** 优先检查这 81 篇的环境说明、权重与数据使用条件。未收录链接的条目仍可能有公开资源。
+<!-- resources -->
+145 篇论文附有代码或项目链接，126 篇附有数据链接，**其中 81 篇两者都有**。
+<!-- /resources -->
 
-![571 篇文献的资源覆盖。两类链接都有 81 篇，仅代码或项目 64 篇，仅数据 45 篇，均未收录 381 篇](figures/resources.svg)
+[代码与数据对照表](guides/resources.md)保留原表代码状态，区分官方实现、推理演示、部分工具及待发布项目。开始复现前，先确认仓库版本、模型权重和数据使用条件。
 
-| 任务 | 可直接查看的实现 | 复现前最先核对 |
-|---|---|---|
-| 脑 MRI 补全 | [DiffM4RI](https://github.com/27yw/DiffM4RI) · [D2Diff](https://github.com/sanuwanihewa/D2Diff) | BraTS 版本、缺失序列与患者划分 |
+![按项目和数据链接的有无将文献划分为四个互斥组，列出篇数和占比](figures/resources.svg)
+
+| 任务 | 项目 | 首先核对 |
+|:---|:---|:---|
+| 脑 MRI 补全 | [DiffM4RI](https://github.com/27yw/DiffM4RI) · [D2Diff](https://github.com/sanuwanihewa/D2Diff) | BraTS 版本、缺失序列、患者划分 |
 | 定量 MRI | [FlowQmap](https://github.com/shiran-yu/FlowQmap) | 样例、权重的访问条件和预处理代码 |
 | 纵向报告 | [STRIVE](https://github.com/ku-milab/STRIVE) | 同一患者的影像配对、历史报告和时间顺序 |
 | 少步采样 | [LIST](https://github.com/Dugehude/LIST) | 退化算子、网络调用次数和实测耗时 |
 
+<a id="overview"></a>
+## 数据概览
+
+### 哪些方向能找到项目？
+
+![不同方向的论文总数与其中带代码或项目链接的篇数](figures/topics.svg)
+
+按题名、中文要点与主题匹配关键词，同一篇论文可属于多个方向。网站全文检索还覆盖作者、机构、数据集等字段。[在线查看图表和下载 SVG](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#stats)
+
+<details>
+<summary><strong>按年份比较文献和会议活动</strong></summary>
+
+![各年文献与会议活动收录量，2022 年及以前合并统计](figures/years.svg)
+
+会议活动包括主会报告、教程、研讨会、挑战赛及部分议程汇总。2027 年是定向增补，柱高只表示本库收录量。
+
+</details>
+
+<details>
+<summary><strong>按会议比较文献和活动</strong></summary>
+
+![十个会议系列的收录量，左侧为文献，右侧为会议活动，两侧的长度使用相同比例](figures/venues.svg)
+
+按来源中的会议简称合并不同届次，期刊与预印本不计入。图中零值表示本库未收录对应记录。
+
+</details>
+
+<a id="network"></a>
+## 从会议追踪团队
+
+在专题页打开「相关条目」，可以从会议报告找到研究者，再查看研究组主页。参与者包括讲者、组织者和共同作者，同名人员需对照机构及会议主页确认。
+
+![从四个专题或论文编号追踪研究者及其团队](figures/network.svg)
+
+研究组入口　[UNC · Mingxia Liu](https://mingxia.web.unc.edu/)　·　[CUHK · AIM](https://github.com/CUHK-AIM-Group)　·　[NVIDIA · GenAIR](https://research.nvidia.com/labs/genair/)　·　[KAIST · BISPL](https://bispl-website.github.io/)
+
 <a id="study"></a>
-## 选题示例 · 模型能否识别病情变化？
+## 选题示例：模型能识别病情变化吗？
 
-[STRIVE](https://arxiv.org/abs/2608.24237) 和 [RACE](https://arxiv.org/abs/2612.19564) 都提到 Longitudinal-MIMIC。可以先核对两篇论文的配对规则，再设计下面的三组实验。**图中是建议方案，尚未运行。**
+[STRIVE](https://arxiv.org/abs/2608.24237) 与 [RACE](https://arxiv.org/abs/2612.19564) 都提及 Longitudinal-MIMIC。先核对纳入标准和配对规则，再用相同模型、相同检查记录做三组对照。**下图为实验设计，尚未运行。**
 
-![纵向报告生成对照实验。A 只看当前胸片，B 增加历史胸片，C 再加既往报告，逐步检查无依据的比较、变化识别和历史照抄](figures/experiment.svg)
+![A 仅输入当前胸片，B 增加历史胸片，C 再加入既往报告](figures/experiment.svg)
 
-- **B 对 A**　加入历史胸片后，新增、消退和稳定三类变化的召回率各提高多少？
-- **C 对 B**　加入既往报告后，是否更容易把已经消退的异常写进当前报告？
-- **共同控制**　按患者划分数据，三组用同一批检查和同一模型。当前报告仅用于评价，分别记录三类变化的精确率与召回率。
+- **B 与 A 比较**　加入历史胸片后，新增、消退、稳定三类变化的精确率和召回率各提高多少？
+- **C 与 B 比较**　加入既往报告后，模型是否更容易把已经消退的异常写进当前报告？
+- **共同控制**　按患者划分样本，保持时间顺序，当前报告仅用于评价。
 
-相关专题包括 [AAAI 2027 医学世界模型研讨会](https://med-wm.github.io/aaai27-mwm/) 与 [2027 会议精读笔记](guides/2027.md)。
+## 数据来源与维护
 
-<a id="search"></a>
-## 交互式检索预览
+调研工作簿整理于 2026 年 12 月 21 日。团队条目包括院系、企业团队及合作网络。收录链接可能变动，引用前请核对原文、正式出版信息与许可。仓库不分发论文全文、患者数据或原始工作簿。
 
-[点击打开在线检索页](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library)，可组合筛选、查看统计和导出 CSV。无需安装软件，搜索和统计均在浏览器本地运行。打开原文和仓库链接需要联网。
-
-按 **/** 聚焦搜索框。试试输入 **BraTS**，勾选「含代码或项目」，或输入 **#604** 查看多中心医学影像教程及相关研究者。点击「统计」查看整个资料库的方向、来源和年份分布。
-
-[![网页预览](preview.png)](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/)
-
-## 数据边界
-
-本版来自 2026 年 12 月 21 日整理的六表工作簿。编号沿用原始调研记录。会议活动包括主会报告、教程、研讨会、挑战赛和部分议程汇总。人员含讲者、组织者与其他相关人员，同名记录可能存在歧义。团队数包含院系、企业团队及合作网络。方向按中英文关键词匹配，一篇文章可以命中多个方向。
-
-链接代表原调研记录中的资源线索，不能保证持续有效或代码已复现。引用时请核对原文、正式出版信息、许可和数据申请要求。本仓库不分发论文全文、患者数据或原始工作簿。
-
-导航思路参考 [AI-LLM-Learning-Roadmap](https://github.com/mad-forg/AI-LLM-Learning-Roadmap)。欢迎通过 Issue 提交带原文链接的更正。
+[维护指南](CONTRIBUTING.md) · [提交更正](https://github.com/Fire-work-creator/Awesome-Generative-AI-Research/issues) · 导航思路参考 [AI-LLM-Learning-Roadmap](https://github.com/mad-forg/AI-LLM-Learning-Roadmap)。
