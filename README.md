@@ -11,20 +11,37 @@
 **GenAI Atlas** 收录生成式 AI 论文、会议活动与研究团队，重点关注医学影像合成、纵向报告生成，以及扩散模型和流匹配在这些任务中的应用。
 
 <!-- counts -->
-| [文献](guides/papers.md) | [会议活动](guides/events.md) | [研究者](guides/people.md) | [实验室与团队](guides/labs.md) |
-| :---: | :---: | :---: | :---: |
-| **571** | **356** | **1,260** | **89** |
+<p align="center"><a href="guides/papers.md"><strong>571</strong> 文献</a>　 · 　<a href="guides/events.md"><strong>356</strong> 会议活动</a>　 · 　<a href="guides/people.md"><strong>1,260</strong> 研究者</a>　 · 　<a href="guides/labs.md"><strong>89</strong> 实验室与团队</a></p>
 <!-- /counts -->
+
+[浏览七张研究图解 ↗](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#stats?chart=routes)
+
+<a id="routes"></a>
+## 四条精读路线
+
+每个分图对应一条路线，沿箭头依次阅读。图中编号沿用调研记录，[精读指南](guides/roadmap.md)列出了完整的阅读顺序和实验建议。
+
+![脑 MRI 补全、纵向报告、扩散与流匹配、可控图像与视频的论文阅读顺序](figures/routes.svg)
+
+**[脑 MRI 序列补全](guides/roadmap.md#mri)**　整体相似度提高时，小病灶的边界还清晰吗？<br>
+[DiffM4RI](https://ieeexplore.ieee.org/document/11038944/) 与 [D2Diff](https://github.com/sanuwanihewa/D2Diff)
+
+**[纵向报告生成](guides/roadmap.md#reports)**　模型能否区分真实变化和历史报告中的旧结论？<br>
+[STRIVE](https://arxiv.org/abs/2608.24237) 与 [RACE](https://arxiv.org/abs/2612.19564)
+
+**[扩散与流匹配](guides/roadmap.md#flow)**　如何在同一设备上比较推理耗时和重建误差？<br>
+[Flow Matching](https://arxiv.org/abs/2210.02747) 与 [LIST](https://github.com/Dugehude/LIST)
+
+**[可控图像与视频](guides/roadmap.md#video)**　跨镜头时，哪些内容应保持一致，哪些需要变化？<br>
+[FadeMem](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/915) 与 [MoviEdit](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/922)
 
 <a id="search"></a>
 ## 从一个问题开始
 
-| 我想…… | 直接打开 |
-|:---|:---|
-| 找同一数据集上的方法 | [BraTS 论文](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?type=papers&q=BraTS) · [Longitudinal-MIMIC](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?q=Longitudinal-MIMIC) |
-| 挑一篇论文复现 | [同时含项目与数据链接的论文](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?type=papers&code=1&dataLink=1) · [复现记录模板](guides/reproduce.md) |
-| 按会议查找报告 | [MICCAI 活动](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?type=events&venue=MICCAI) · [AAAI 2027](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?year=2027&venue=AAAI) |
-| 认识一个研究组 | [多中心影像教程](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/604) → [Mingxia Liu](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/P0049) → [UNC 研究组](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/L046) |
+- **找同一数据集上的方法**　[BraTS 论文](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?type=papers&q=BraTS) · [Longitudinal-MIMIC](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?q=Longitudinal-MIMIC)
+- **挑一篇论文复现**　[同时含项目与数据链接的论文](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?type=papers&code=1&dataLink=1) · [复现记录模板](guides/reproduce.md)
+- **按会议查找报告**　[MICCAI 活动](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?type=events&venue=MICCAI) · [AAAI 2027](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#library?year=2027&venue=AAAI)
+- **认识一个研究组**　[多中心影像教程](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/604) → [Mingxia Liu](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/P0049) → [UNC 研究组](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/L046)
 
 按 **/** 聚焦搜索框，输入 `#79` 可精确查找 [DiffM4RI](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/79)。复制地址栏链接可分享当前筛选，打开条目可复制单篇链接。**导出 CSV** 包含所有匹配记录，保留当前排序。收藏仅保存在当前浏览器。
 
@@ -37,20 +54,6 @@
 
 </details>
 
-<a id="routes"></a>
-## 四条精读路线
-
-每条路线从左向右阅读。图中编号沿用调研记录，[精读指南](guides/roadmap.md)列出了完整的阅读顺序和实验建议。
-
-![脑 MRI 补全、纵向报告、扩散与流匹配、可控图像与视频的论文阅读顺序](figures/routes.svg)
-
-| 方向 | 建议对照 | 阅读时关注 |
-|:---|:---|:---|
-| [脑 MRI 序列补全](guides/roadmap.md#mri) | [DiffM4RI](https://ieeexplore.ieee.org/document/11038944/) 与 [D2Diff](https://github.com/sanuwanihewa/D2Diff) | 整体相似度提高时，小病灶的边界还清晰吗？ |
-| [纵向报告生成](guides/roadmap.md#reports) | [STRIVE](https://arxiv.org/abs/2608.24237) 与 [RACE](https://arxiv.org/abs/2612.19564) | 模型能否区分真实变化和历史报告中的旧结论？ |
-| [扩散与流匹配](guides/roadmap.md#flow) | [Flow Matching](https://arxiv.org/abs/2210.02747) 与 [LIST](https://github.com/Dugehude/LIST) | 如何在同一设备上比较推理耗时和重建误差？ |
-| [可控图像与视频](guides/roadmap.md#video) | [FadeMem](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/915) 与 [MoviEdit](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/922) | 跨镜头时，哪些内容应保持一致，哪些需要变化？ |
-
 <a id="resources"></a>
 ## 代码与数据
 
@@ -62,12 +65,10 @@
 
 ![按项目和数据链接的有无将文献划分为四个互斥组，列出篇数和占比](figures/resources.svg)
 
-| 任务 | 项目 | 首先核对 |
-|:---|:---|:---|
-| 脑 MRI 补全 | [DiffM4RI](https://github.com/27yw/DiffM4RI) · [D2Diff](https://github.com/sanuwanihewa/D2Diff) | BraTS 版本、缺失序列、患者划分 |
-| 定量 MRI | [FlowQmap](https://github.com/shiran-yu/FlowQmap) | 样例、权重的访问条件和预处理代码 |
-| 纵向报告 | [STRIVE](https://github.com/ku-milab/STRIVE) | 同一患者的影像配对、历史报告和时间顺序 |
-| 少步采样 | [LIST](https://github.com/Dugehude/LIST) | 退化算子、网络调用次数和实测耗时 |
+- **脑 MRI 补全**　[DiffM4RI](https://github.com/27yw/DiffM4RI) · [D2Diff](https://github.com/sanuwanihewa/D2Diff)　核对 BraTS 版本、缺失序列、患者划分。
+- **定量 MRI**　[FlowQmap](https://github.com/shiran-yu/FlowQmap)　核对样例、权重的访问条件和预处理代码。
+- **纵向报告**　[STRIVE](https://github.com/ku-milab/STRIVE)　核对同一患者的影像配对、历史报告和时间顺序。
+- **少步采样**　[LIST](https://github.com/Dugehude/LIST)　核对退化算子、网络调用次数和实测耗时。
 
 <a id="overview"></a>
 ## 数据概览
@@ -101,9 +102,13 @@
 
 在专题页打开「相关条目」，可以从会议报告找到研究者，再查看研究组主页。参与者包括讲者、组织者和共同作者，同名人员需对照机构及会议主页确认。
 
-![从四个专题或论文编号追踪研究者及其团队](figures/network.svg)
+[NeurIPS 2025 · SPIGM](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/567) 同时关联 [Arash Vahdat](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/P0010) 和 [Heli Ben-Hamu](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/P0066)。沿两侧的连线，可继续查看 [CVPR 扩散加速教程](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/803) 与 [NeurIPS 流匹配教程](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/624)。
 
-研究组入口　[UNC · Mingxia Liu](https://mingxia.web.unc.edu/)　·　[CUHK · AIM](https://github.com/CUHK-AIM-Group)　·　[NVIDIA · GenAIR](https://research.nvidia.com/labs/genair/)　·　[KAIST · BISPL](https://bispl-website.github.io/)
+![SPIGM 关联的研究者、会议与 NVIDIA GenAIR 和 Meta FAIR 团队](figures/network.svg)
+
+图中团队　[Meta FAIR](https://github.com/facebookresearch/flow_matching)　·　[NVIDIA · GenAIR](https://research.nvidia.com/labs/genair/)
+
+其他研究组　[UNC · Mingxia Liu](https://mingxia.web.unc.edu/)　·　[CUHK · AIM](https://github.com/CUHK-AIM-Group)　·　[KAIST · BISPL](https://bispl-website.github.io/)
 
 <a id="study"></a>
 ## 选题示例：模型能识别病情变化吗？

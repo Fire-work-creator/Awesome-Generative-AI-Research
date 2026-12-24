@@ -29,12 +29,13 @@ def readmes():
     filenames = ['papers','events','people','labs']
     for en,name in [(False,'README.md'),(True,'README.en.md')]:
         labels = ['Papers','Conference events','Researchers','Labs and teams'] if en else [*kinds[:3],'实验室与团队']
-        links = [f'[{label}](guides/{target}.md)' for label,target in zip(labels,filenames)]
-        table = ['| '+' | '.join(row)+' |' for row in (links,[':---:']*4,[f'**{counts[k]:,}**' for k in kinds])]
+        links = [f'<a href="guides/{target}.md"><strong>{counts[k]:,}</strong> {label}</a>'
+                 for label,target,k in zip(labels,filenames,kinds)]
+        navigation = '<p align="center">' + '　 · 　'.join(links) + '</p>'
         line = (f'{code} papers have a code or project link, {datasets} link to data, and **{both} include both**.'
                 if en else f'{code} 篇论文附有代码或项目链接，{datasets} 篇附有数据链接，**其中 {both} 篇两者都有**。')
         dest = ROOT/name
-        body = fill(dest.read_text(encoding='utf8'),'counts','\n'.join(table))
+        body = fill(dest.read_text(encoding='utf8'),'counts',navigation)
         dest.write_text(fill(body,'resources',line),encoding='utf8')
 
 

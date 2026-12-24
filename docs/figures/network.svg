@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" fill="#000000" role="img" aria-labelledby="title">
+<title id="title">SPIGM 研讨会关联的研究者、其他活动及团队</title>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<path d="M265 199 C265 71 265 67 110 67" stroke="#617893" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M265 199 C110 199 110 199 110 334" stroke="#617893" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M265 199 C360 199 380 101 451 101" stroke="#617893" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(110 67) scale(1)">
+<path d="M-25 -42H25L50 0L25 42H-25L-50 0Z" stroke="#344355" stroke-width="2.4" fill="#DFEBF6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-25" y="-19" width="50" height="31" rx="3" fill="white" stroke="#344355" stroke-width="2.4"/>
+<path d="M-12 25L0 12L12 25M-16 2L-6 -7L2 0L15 -12" stroke="#3A6FB0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="110" y="144" text-anchor="middle" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">CVPR 2026</text>
+<text x="110" y="174" text-anchor="middle" font-size="24" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">#803</text>
+<g transform="translate(500 101) scale(1)">
+<path d="M-25 -42H25L50 0L25 42H-25L-50 0Z" stroke="#344355" stroke-width="2.4" fill="#DFEBF6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-25" y="-19" width="50" height="31" rx="3" fill="white" stroke="#344355" stroke-width="2.4"/>
+<path d="M-12 25L0 12L12 25M-16 2L-6 -7L2 0L15 -12" stroke="#3A6FB0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="500" y="38" text-anchor="middle" font-size="27" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">SPIGM  #567</text>
+<text x="500" y="178" text-anchor="middle" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">NeurIPS 2025</text>
+<circle cx="265" cy="199" r="42" fill="#AAC4DD" stroke="#344355" stroke-width="2"/>
+<circle cx="265" cy="186" r="13" fill="white" stroke="#344355" stroke-width="2"/>
+<g transform="translate(265 199) scale(1)">
+<path d="M-24 21C-23 -6 23 -6 24 21Z" stroke="#344355" stroke-width="2" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="273" y="282" text-anchor="middle" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">Arash Vahdat</text>
+<g transform="translate(110 328) scale(1)">
+<rect x="-40" y="-36" width="80" height="72" rx="14" fill="#F1DADA" stroke="#344355" stroke-width="2.4"/>
+<path d="M-27 -8L0 -24L27 -8ZM-26 21H26M-21 15H21 M-18 -2V14 M-6 -2V14 M6 -2V14 M18 -2V14" stroke="#344355" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="110" y="402" text-anchor="middle" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">NVIDIA GenAIR</text>
+<path d="M735 199 C735 71 735 67 890 67" stroke="#617893" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M735 199 C890 199 890 199 890 334" stroke="#617893" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M735 199 C640 199 620 101 549 101" stroke="#617893" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(890 67) scale(1)">
+<path d="M-25 -42H25L50 0L25 42H-25L-50 0Z" stroke="#344355" stroke-width="2.4" fill="#DFEBF6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-25" y="-19" width="50" height="31" rx="3" fill="white" stroke="#344355" stroke-width="2.4"/>
+<path d="M-12 25L0 12L12 25M-16 2L-6 -7L2 0L15 -12" stroke="#3A6FB0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="890" y="144" text-anchor="middle" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">NeurIPS 2024</text>
+<text x="890" y="174" text-anchor="middle" font-size="24" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">#624</text>
+<circle cx="735" cy="199" r="42" fill="#AAC4DD" stroke="#344355" stroke-width="2"/>
+<circle cx="735" cy="186" r="13" fill="white" stroke="#344355" stroke-width="2"/>
+<g transform="translate(735 199) scale(1)">
+<path d="M-24 21C-23 -6 23 -6 24 21Z" stroke="#344355" stroke-width="2" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="727" y="282" text-anchor="middle" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">Heli Ben-Hamu</text>
+<g transform="translate(890 328) scale(1)">
+<rect x="-40" y="-36" width="80" height="72" rx="14" fill="#F1DADA" stroke="#344355" stroke-width="2.4"/>
+<path d="M-27 -8L0 -24L27 -8ZM-26 21H26M-21 15H21 M-18 -2V14 M-6 -2V14 M6 -2V14 M18 -2V14" stroke="#344355" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="890" y="402" text-anchor="middle" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">Meta FAIR</text>
+</svg>

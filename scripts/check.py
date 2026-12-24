@@ -42,16 +42,19 @@ class Assets(HTMLParser):
     def handle_starttag(self,tag,attrs):
         for k,v in attrs:
             if k in ('src','href') and v and not v.startswith(('https://','#')):
-                assert (DOCS/v).is_file(),v
+                assert (DOCS/v.split('?')[0]).is_file(),v
 
 
 Assets().feed((DOCS/'index.html').read_text(encoding='utf8'))
+assert (DOCS/'figures/routes-mobile.svg').is_file()
+for name in ['README.md','README.en.md']:
+    assert not re.search(r'^\s*\|.*\|', (ROOT/name).read_text(encoding='utf8'), re.M), name
 for f in ROOT.glob('figures/*.svg'):
     svg = ET.parse(f).getroot()
     assert svg.get('fill')=='#000000' and svg.get('font-family').startswith('Arial,'), f
     for text in svg.iter('{http://www.w3.org/2000/svg}text'):
         assert text.get('fill','#000000')=='#000000' and int(text.get('font-size'))>=23,f
-for name in ['years','venues','topics','resources']:
+for name in ['years','venues','topics','resources','routes','network','experiment']:
     assert (ROOT/f'figures/{name}.svg').read_bytes()==(DOCS/f'figures/{name}.svg').read_bytes(),name
 for f in [ROOT/'cover.svg',DOCS/'atlas.svg',*sorted((DOCS/'assets').glob('*.svg'))]:
     ET.parse(f)

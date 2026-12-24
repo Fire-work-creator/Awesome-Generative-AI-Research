@@ -1,27 +1,166 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="301" viewBox="0 0 1000 301" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" fill="#000000" role="img" aria-labelledby="title">
-<title id="title">纵向报告生成的三组输入与评价重点</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="432" viewBox="0 0 1000 432" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" fill="#000000" role="img" aria-labelledby="title">
+<title id="title">三组实验依次加入历史影像和报告</title>
 <rect width="100%" height="100%" fill="#FFFFFF"/>
-<path d="M18 10L982 10" stroke="#000000" stroke-width="2.6"/>
-<text x="66" y="51" text-anchor="middle" font-size="27" font-weight="700">组别</text>
-<text x="210" y="51" text-anchor="middle" font-size="27" font-weight="700">当前胸片</text>
-<text x="386" y="51" text-anchor="middle" font-size="27" font-weight="700">历史胸片</text>
-<text x="562" y="51" text-anchor="middle" font-size="27" font-weight="700">既往报告</text>
-<text x="820" y="51" text-anchor="middle" font-size="27" font-weight="700">评价重点</text>
-<path d="M18 71L982 71" stroke="#344355" stroke-width="2"/>
-<path d="M18 286L982 286" stroke="#000000" stroke-width="2.6"/>
-<text x="66" y="120" text-anchor="middle" font-size="29" font-weight="700">A</text>
-<path d="M196 110l10 11 20-23" stroke="#3A6FB0" stroke-width="6" fill="none"/>
-<path d="M374 110L398 110" stroke="#000000" stroke-width="3"/>
-<path d="M550 110L574 110" stroke="#000000" stroke-width="3"/>
-<text x="820" y="119" text-anchor="middle" font-size="26" font-weight="400">无依据的变化描述</text>
-<text x="66" y="189" text-anchor="middle" font-size="29" font-weight="700">B</text>
-<path d="M196 179l10 11 20-23" stroke="#3A6FB0" stroke-width="6" fill="none"/>
-<path d="M372 179l10 11 20-23" stroke="#3A6FB0" stroke-width="6" fill="none"/>
-<path d="M550 179L574 179" stroke="#000000" stroke-width="3"/>
-<text x="820" y="188" text-anchor="middle" font-size="26" font-weight="400">新增、消退与稳定</text>
-<text x="66" y="258" text-anchor="middle" font-size="29" font-weight="700">C</text>
-<path d="M196 248l10 11 20-23" stroke="#3A6FB0" stroke-width="6" fill="none"/>
-<path d="M372 248l10 11 20-23" stroke="#3A6FB0" stroke-width="6" fill="none"/>
-<path d="M548 248l10 11 20-23" stroke="#3A6FB0" stroke-width="6" fill="none"/>
-<text x="820" y="257" text-anchor="middle" font-size="26" font-weight="400">已消退异常的误报</text>
+<text x="166" y="42" text-anchor="middle" font-size="32" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">A</text>
+<g transform="translate(166.0 107) scale(0.92)">
+<rect x="-42" y="-43" width="84" height="86" rx="7" fill="#F5F8FC" stroke="#344355" stroke-width="2.4"/>
+<path d="M0 -36V-14L-13 -4 M0 -14L13 -4" stroke="#344355" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="scale(1 1)">
+<path d="M-6 -24 C-22 -33 -34 -4 -33 24 C-33 34 -19 24 -10 26 Q-3 26 -4 14 L-4 -13 Z" stroke="#344355" stroke-width="1.7" fill="#AAC4DD" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-35 -28L-19 -22L-7 -26" stroke="#344355" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -12 Q-24 -7 -29 -1" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -3 Q-24 2 -29 8" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 6 Q-24 11 -29 17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 15 Q-24 20 -29 26" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="scale(-1 1)">
+<path d="M-6 -24 C-22 -33 -34 -4 -33 24 C-33 34 -19 24 -10 26 Q-3 26 -4 14 L-4 -13 Z" stroke="#344355" stroke-width="1.7" fill="#AAC4DD" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-35 -28L-19 -22L-7 -26" stroke="#344355" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -12 Q-24 -7 -29 -1" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -3 Q-24 2 -29 8" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 6 Q-24 11 -29 17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 15 Q-24 20 -29 26" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M1 6 Q8 -4 13 13 Q15 30 -6 22 L-6 13Z" stroke="#344355" stroke-width="1.4" fill="#F9FBFD" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="166" y="184" text-anchor="middle" font-size="23" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">当前胸片</text>
+<path d="M166.0 199 C166.0 231 166 204 166 239" stroke="#344355" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 230l6 12 6-12Z" stroke="#344355" stroke-width="2" fill="#344355" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(166 286) scale(1)">
+<path d="M-47 -18L-16 -33L15 -18V18L-16 33L-47 18Z" stroke="#344355" stroke-width="1.8" fill="#E4ECF5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-47 -18L-16 -3L15 -18M-16 -3V33" stroke="#344355" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-31 -18L0 -33L31 -18V18L0 33L-31 18Z" stroke="#344355" stroke-width="1.8" fill="#AAC4DD" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-31 -18L0 -3L31 -18M0 -3V33" stroke="#344355" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15 -18L16 -33L47 -18V18L16 33L-15 18Z" stroke="#344355" stroke-width="1.8" fill="#3A6FB0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15 -18L16 -3L47 -18M16 -3V33" stroke="#344355" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M166 328L166 360" stroke="#344355" stroke-width="2"/>
+<path d="M160 351l6 12 6-12Z" stroke="#344355" stroke-width="2" fill="#344355" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="404" text-anchor="middle" font-size="26" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">无依据的变化描述</text>
+<text x="500" y="42" text-anchor="middle" font-size="32" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">B</text>
+<g transform="translate(449.0 107) scale(0.92)">
+<rect x="-42" y="-43" width="84" height="86" rx="7" fill="#F5F8FC" stroke="#344355" stroke-width="2.4"/>
+<path d="M0 -36V-14L-13 -4 M0 -14L13 -4" stroke="#344355" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="scale(1 1)">
+<path d="M-6 -24 C-22 -33 -34 -4 -33 24 C-33 34 -19 24 -10 26 Q-3 26 -4 14 L-4 -13 Z" stroke="#344355" stroke-width="1.7" fill="#AAC4DD" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-35 -28L-19 -22L-7 -26" stroke="#344355" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -12 Q-24 -7 -29 -1" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -3 Q-24 2 -29 8" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 6 Q-24 11 -29 17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 15 Q-24 20 -29 26" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="scale(-1 1)">
+<path d="M-6 -24 C-22 -33 -34 -4 -33 24 C-33 34 -19 24 -10 26 Q-3 26 -4 14 L-4 -13 Z" stroke="#344355" stroke-width="1.7" fill="#AAC4DD" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-35 -28L-19 -22L-7 -26" stroke="#344355" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -12 Q-24 -7 -29 -1" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -3 Q-24 2 -29 8" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 6 Q-24 11 -29 17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 15 Q-24 20 -29 26" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M1 6 Q8 -4 13 13 Q15 30 -6 22 L-6 13Z" stroke="#344355" stroke-width="1.4" fill="#F9FBFD" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="449" y="184" text-anchor="middle" font-size="23" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">当前胸片</text>
+<path d="M449.0 199 C449.0 231 500 204 500 239" stroke="#344355" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(551.0 107) scale(0.92)">
+<rect x="-42" y="-43" width="84" height="86" rx="7" fill="#F5F8FC" stroke="#344355" stroke-width="2.4"/>
+<path d="M0 -36V-14L-13 -4 M0 -14L13 -4" stroke="#344355" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="scale(1 1)">
+<path d="M-6 -24 C-22 -33 -34 -4 -33 24 C-33 34 -19 24 -10 26 Q-3 26 -4 14 L-4 -13 Z" stroke="#344355" stroke-width="1.7" fill="#D8A3A3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-35 -28L-19 -22L-7 -26" stroke="#344355" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -12 Q-24 -7 -29 -1" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -3 Q-24 2 -29 8" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 6 Q-24 11 -29 17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 15 Q-24 20 -29 26" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="scale(-1 1)">
+<path d="M-6 -24 C-22 -33 -34 -4 -33 24 C-33 34 -19 24 -10 26 Q-3 26 -4 14 L-4 -13 Z" stroke="#344355" stroke-width="1.7" fill="#D8A3A3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-35 -28L-19 -22L-7 -26" stroke="#344355" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -12 Q-24 -7 -29 -1" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -3 Q-24 2 -29 8" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 6 Q-24 11 -29 17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 15 Q-24 20 -29 26" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M1 6 Q8 -4 13 13 Q15 30 -6 22 L-6 13Z" stroke="#344355" stroke-width="1.4" fill="#F9FBFD" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="551" y="184" text-anchor="middle" font-size="23" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">历史胸片</text>
+<path d="M551.0 199 C551.0 231 500 204 500 239" stroke="#344355" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M494 230l6 12 6-12Z" stroke="#344355" stroke-width="2" fill="#344355" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(500 286) scale(1)">
+<path d="M-47 -18L-16 -33L15 -18V18L-16 33L-47 18Z" stroke="#344355" stroke-width="1.8" fill="#E4ECF5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-47 -18L-16 -3L15 -18M-16 -3V33" stroke="#344355" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-31 -18L0 -33L31 -18V18L0 33L-31 18Z" stroke="#344355" stroke-width="1.8" fill="#AAC4DD" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-31 -18L0 -3L31 -18M0 -3V33" stroke="#344355" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15 -18L16 -33L47 -18V18L16 33L-15 18Z" stroke="#344355" stroke-width="1.8" fill="#3A6FB0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15 -18L16 -3L47 -18M16 -3V33" stroke="#344355" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M500 328L500 360" stroke="#344355" stroke-width="2"/>
+<path d="M494 351l6 12 6-12Z" stroke="#344355" stroke-width="2" fill="#344355" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="500" y="404" text-anchor="middle" font-size="26" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">新增、消退与稳定</text>
+<text x="834" y="42" text-anchor="middle" font-size="32" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">C</text>
+<g transform="translate(732.0 107) scale(0.92)">
+<rect x="-42" y="-43" width="84" height="86" rx="7" fill="#F5F8FC" stroke="#344355" stroke-width="2.4"/>
+<path d="M0 -36V-14L-13 -4 M0 -14L13 -4" stroke="#344355" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="scale(1 1)">
+<path d="M-6 -24 C-22 -33 -34 -4 -33 24 C-33 34 -19 24 -10 26 Q-3 26 -4 14 L-4 -13 Z" stroke="#344355" stroke-width="1.7" fill="#AAC4DD" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-35 -28L-19 -22L-7 -26" stroke="#344355" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -12 Q-24 -7 -29 -1" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -3 Q-24 2 -29 8" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 6 Q-24 11 -29 17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 15 Q-24 20 -29 26" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="scale(-1 1)">
+<path d="M-6 -24 C-22 -33 -34 -4 -33 24 C-33 34 -19 24 -10 26 Q-3 26 -4 14 L-4 -13 Z" stroke="#344355" stroke-width="1.7" fill="#AAC4DD" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-35 -28L-19 -22L-7 -26" stroke="#344355" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -12 Q-24 -7 -29 -1" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -3 Q-24 2 -29 8" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 6 Q-24 11 -29 17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 15 Q-24 20 -29 26" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M1 6 Q8 -4 13 13 Q15 30 -6 22 L-6 13Z" stroke="#344355" stroke-width="1.4" fill="#F9FBFD" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="732" y="184" text-anchor="middle" font-size="23" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">当前胸片</text>
+<path d="M732.0 199 C732.0 231 834 204 834 239" stroke="#344355" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(834.0 107) scale(0.92)">
+<rect x="-42" y="-43" width="84" height="86" rx="7" fill="#F5F8FC" stroke="#344355" stroke-width="2.4"/>
+<path d="M0 -36V-14L-13 -4 M0 -14L13 -4" stroke="#344355" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="scale(1 1)">
+<path d="M-6 -24 C-22 -33 -34 -4 -33 24 C-33 34 -19 24 -10 26 Q-3 26 -4 14 L-4 -13 Z" stroke="#344355" stroke-width="1.7" fill="#D8A3A3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-35 -28L-19 -22L-7 -26" stroke="#344355" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -12 Q-24 -7 -29 -1" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -3 Q-24 2 -29 8" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 6 Q-24 11 -29 17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 15 Q-24 20 -29 26" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="scale(-1 1)">
+<path d="M-6 -24 C-22 -33 -34 -4 -33 24 C-33 34 -19 24 -10 26 Q-3 26 -4 14 L-4 -13 Z" stroke="#344355" stroke-width="1.7" fill="#D8A3A3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-35 -28L-19 -22L-7 -26" stroke="#344355" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -12 Q-24 -7 -29 -1" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 -3 Q-24 2 -29 8" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 6 Q-24 11 -29 17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9 15 Q-24 20 -29 26" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M1 6 Q8 -4 13 13 Q15 30 -6 22 L-6 13Z" stroke="#344355" stroke-width="1.4" fill="#F9FBFD" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="834" y="184" text-anchor="middle" font-size="23" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">历史胸片</text>
+<path d="M834.0 199 C834.0 231 834 204 834 239" stroke="#344355" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(936.0 107) scale(0.92)">
+<path d="M-32 -43H13L32 -24V43H-32Z" stroke="#344355" stroke-width="2.5" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13 -43V-24H32Z" stroke="#344355" stroke-width="2" fill="#3A6FB0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-21 -27H-4 M-21 17H20 M-21 28H8" stroke="#344355" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-21 -3H-12L-8 -10L-3 5L3 -17L8 -3H21" stroke="#3A6FB0" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="936" y="184" text-anchor="middle" font-size="23" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">既往报告</text>
+<path d="M936.0 199 C936.0 231 834 204 834 239" stroke="#344355" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M828 230l6 12 6-12Z" stroke="#344355" stroke-width="2" fill="#344355" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(834 286) scale(1)">
+<path d="M-47 -18L-16 -33L15 -18V18L-16 33L-47 18Z" stroke="#344355" stroke-width="1.8" fill="#E4ECF5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-47 -18L-16 -3L15 -18M-16 -3V33" stroke="#344355" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-31 -18L0 -33L31 -18V18L0 33L-31 18Z" stroke="#344355" stroke-width="1.8" fill="#AAC4DD" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-31 -18L0 -3L31 -18M0 -3V33" stroke="#344355" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15 -18L16 -33L47 -18V18L16 33L-15 18Z" stroke="#344355" stroke-width="1.8" fill="#3A6FB0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15 -18L16 -3L47 -18M16 -3V33" stroke="#344355" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M834 328L834 360" stroke="#344355" stroke-width="2"/>
+<path d="M828 351l6 12 6-12Z" stroke="#344355" stroke-width="2" fill="#344355" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="834" y="404" text-anchor="middle" font-size="26" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">已消退异常的误报</text>
 </svg>

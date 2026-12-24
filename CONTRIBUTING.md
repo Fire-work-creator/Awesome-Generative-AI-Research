@@ -16,7 +16,7 @@
 | `docs/app.js` | 界面、筛选链接、收藏及详情导航 |
 | `guides/` | 论文、活动、研究者、团队、双链接清单及手写精读笔记 |
 | `scripts/brand.py` | 页首标识、封面和阅读路线图标 |
-| `scripts/figures.py` | 从公开目录生成七张 SVG，其中四张统计图同步到 `docs/figures/` |
+| `scripts/figures.py` | 从公开目录生成七张 SVG，同步到 `docs/figures/` |
 | `scripts/refresh.py` | 重绘封面、图标和科研图，刷新中英文 README 中的计数区块 |
 
 打开 `docs/index.html` 即可使用，不依赖框架、网络字体或远程数据库。GitHub Pages 从 `main` 分支的 `/docs` 发布。调整界面时可用下列命令本地预览。

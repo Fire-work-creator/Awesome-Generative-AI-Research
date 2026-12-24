@@ -2,58 +2,58 @@
 <title id="title">十个会议系列的文献与活动收录量</title>
 <rect width="100%" height="100%" fill="#FFFFFF"/>
 <rect x="164.00" y="21.00" width="26.00" height="22.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
-<text x="202" y="42" text-anchor="start" font-size="27" font-weight="400">Papers</text>
+<text x="202" y="42" text-anchor="start" font-size="27" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">Papers</text>
 <rect x="646.00" y="21.00" width="26.00" height="22.00" fill="#D8A3A3" stroke="#344355" stroke-width="1.5"/>
-<text x="684" y="42" text-anchor="start" font-size="27" font-weight="400">Conference events</text>
+<text x="684" y="42" text-anchor="start" font-size="27" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">Conference events</text>
 <rect x="263.60" y="77.00" width="147.40" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
 <rect x="589.00" y="77.00" width="335.00" height="28.00" fill="#D8A3A3" stroke="#344355" stroke-width="1.5"/>
-<text x="250.6" y="100" text-anchor="end" font-size="25" font-weight="400">44</text>
-<text x="937" y="100" text-anchor="start" font-size="25" font-weight="400">100</text>
-<text x="500" y="100" text-anchor="middle" font-size="26" font-weight="700">AAAI</text>
+<text x="250.6" y="100" text-anchor="end" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">44</text>
+<text x="937" y="100" text-anchor="start" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">100</text>
+<text x="500" y="100" text-anchor="middle" font-size="26" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">AAAI</text>
 <rect x="297.10" y="130.00" width="113.90" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
 <rect x="589.00" y="130.00" width="328.30" height="28.00" fill="#D8A3A3" stroke="#344355" stroke-width="1.5"/>
-<text x="284.1" y="153" text-anchor="end" font-size="25" font-weight="400">34</text>
-<text x="930.3" y="153" text-anchor="start" font-size="25" font-weight="400">98</text>
-<text x="500" y="153" text-anchor="middle" font-size="26" font-weight="700">MICCAI</text>
+<text x="284.1" y="153" text-anchor="end" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">34</text>
+<text x="930.3" y="153" text-anchor="start" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">98</text>
+<text x="500" y="153" text-anchor="middle" font-size="26" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">MICCAI</text>
 <rect x="122.90" y="183.00" width="288.10" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
 <rect x="589.00" y="183.00" width="53.60" height="28.00" fill="#D8A3A3" stroke="#344355" stroke-width="1.5"/>
-<text x="109.9" y="206" text-anchor="end" font-size="25" font-weight="400">86</text>
-<text x="655.6" y="206" text-anchor="start" font-size="25" font-weight="400">16</text>
-<text x="500" y="206" text-anchor="middle" font-size="26" font-weight="700">ISBI</text>
+<text x="109.9" y="206" text-anchor="end" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">86</text>
+<text x="655.6" y="206" text-anchor="start" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">16</text>
+<text x="500" y="206" text-anchor="middle" font-size="26" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">ISBI</text>
 <rect x="327.25" y="236.00" width="83.75" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
 <rect x="589.00" y="236.00" width="177.55" height="28.00" fill="#D8A3A3" stroke="#344355" stroke-width="1.5"/>
-<text x="314.25" y="259" text-anchor="end" font-size="25" font-weight="400">25</text>
-<text x="779.55" y="259" text-anchor="start" font-size="25" font-weight="400">53</text>
-<text x="500" y="259" text-anchor="middle" font-size="26" font-weight="700">CVPR</text>
+<text x="314.25" y="259" text-anchor="end" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">25</text>
+<text x="779.55" y="259" text-anchor="start" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">53</text>
+<text x="500" y="259" text-anchor="middle" font-size="26" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">CVPR</text>
 <rect x="246.85" y="289.00" width="164.15" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
 <rect x="589.00" y="289.00" width="97.15" height="28.00" fill="#D8A3A3" stroke="#344355" stroke-width="1.5"/>
-<text x="233.85" y="312" text-anchor="end" font-size="25" font-weight="400">49</text>
-<text x="699.15" y="312" text-anchor="start" font-size="25" font-weight="400">29</text>
-<text x="500" y="312" text-anchor="middle" font-size="26" font-weight="700">NeurIPS</text>
+<text x="233.85" y="312" text-anchor="end" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">49</text>
+<text x="699.15" y="312" text-anchor="start" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">29</text>
+<text x="500" y="312" text-anchor="middle" font-size="26" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">NeurIPS</text>
 <rect x="230.10" y="342.00" width="180.90" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
 <rect x="589.00" y="342.00" width="30.15" height="28.00" fill="#D8A3A3" stroke="#344355" stroke-width="1.5"/>
-<text x="217.1" y="365" text-anchor="end" font-size="25" font-weight="400">54</text>
-<text x="632.15" y="365" text-anchor="start" font-size="25" font-weight="400">9</text>
-<text x="500" y="365" text-anchor="middle" font-size="26" font-weight="700">ECCV</text>
+<text x="217.1" y="365" text-anchor="end" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">54</text>
+<text x="632.15" y="365" text-anchor="start" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">9</text>
+<text x="500" y="365" text-anchor="middle" font-size="26" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">ECCV</text>
 <rect x="320.55" y="395.00" width="90.45" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
 <rect x="589.00" y="395.00" width="97.15" height="28.00" fill="#D8A3A3" stroke="#344355" stroke-width="1.5"/>
-<text x="307.55" y="418" text-anchor="end" font-size="25" font-weight="400">27</text>
-<text x="699.15" y="418" text-anchor="start" font-size="25" font-weight="400">29</text>
-<text x="500" y="418" text-anchor="middle" font-size="26" font-weight="700">ACM MM</text>
+<text x="307.55" y="418" text-anchor="end" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">27</text>
+<text x="699.15" y="418" text-anchor="start" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">29</text>
+<text x="500" y="418" text-anchor="middle" font-size="26" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">ACM MM</text>
 <rect x="303.80" y="448.00" width="107.20" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
 <rect x="589.00" y="448.00" width="33.50" height="28.00" fill="#D8A3A3" stroke="#344355" stroke-width="1.5"/>
-<text x="290.8" y="471" text-anchor="end" font-size="25" font-weight="400">32</text>
-<text x="635.5" y="471" text-anchor="start" font-size="25" font-weight="400">10</text>
-<text x="500" y="471" text-anchor="middle" font-size="26" font-weight="700">ICCV</text>
+<text x="290.8" y="471" text-anchor="end" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">32</text>
+<text x="635.5" y="471" text-anchor="start" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">10</text>
+<text x="500" y="471" text-anchor="middle" font-size="26" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">ICCV</text>
 <rect x="350.70" y="501.00" width="60.30" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
 <rect x="589.00" y="501.00" width="40.20" height="28.00" fill="#D8A3A3" stroke="#344355" stroke-width="1.5"/>
-<text x="337.7" y="524" text-anchor="end" font-size="25" font-weight="400">18</text>
-<text x="642.2" y="524" text-anchor="start" font-size="25" font-weight="400">12</text>
-<text x="500" y="524" text-anchor="middle" font-size="26" font-weight="700">IJCAI</text>
+<text x="337.7" y="524" text-anchor="end" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">18</text>
+<text x="642.2" y="524" text-anchor="start" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">12</text>
+<text x="500" y="524" text-anchor="middle" font-size="26" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">IJCAI</text>
 <rect x="390.90" y="554.00" width="20.10" height="28.00" fill="#AAC4DD" stroke="#344355" stroke-width="1.5"/>
-<text x="377.9" y="577" text-anchor="end" font-size="25" font-weight="400">6</text>
-<text x="602" y="577" text-anchor="start" font-size="25" font-weight="400">0</text>
-<text x="500" y="577" text-anchor="middle" font-size="26" font-weight="700">ICLR</text>
+<text x="377.9" y="577" text-anchor="end" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">6</text>
+<text x="602" y="577" text-anchor="start" font-size="25" paint-order="stroke" stroke="white" stroke-width="4" font-weight="400">0</text>
+<text x="500" y="577" text-anchor="middle" font-size="26" paint-order="stroke" stroke="white" stroke-width="4" font-weight="700">ICLR</text>
 <path d="M411 62L411 594" stroke="#344355" stroke-width="2"/>
 <path d="M589 62L589 594" stroke="#344355" stroke-width="2"/>
 </svg>

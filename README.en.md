@@ -5,19 +5,26 @@
 **GenAI Atlas** connects generative AI papers, conference sessions, researchers and labs. The collection focuses on medical image synthesis, longitudinal radiology reports, diffusion models and flow matching. The interface and reading notes are in Chinese. You can search in English by paper title, author, institution or dataset.
 
 <!-- counts -->
-| [Papers](guides/papers.md) | [Conference events](guides/events.md) | [Researchers](guides/people.md) | [Labs and teams](guides/labs.md) |
-| :---: | :---: | :---: | :---: |
-| **571** | **356** | **1,260** | **89** |
+<p align="center"><a href="guides/papers.md"><strong>571</strong> Papers</a>　 · 　<a href="guides/events.md"><strong>356</strong> Conference events</a>　 · 　<a href="guides/people.md"><strong>1,260</strong> Researchers</a>　 · 　<a href="guides/labs.md"><strong>89</strong> Labs and teams</a></p>
 <!-- /counts -->
+
+[Explore all seven figures ↗](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#stats?chart=routes)
 
 ## Start with a question
 
-| Research question | Reading path |
-|---|---|
-| Does a synthesized MRI sequence preserve small lesions? | [Regression baseline](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/403) → [DiffM4RI](https://github.com/27yw/DiffM4RI) → [D2Diff](https://github.com/sanuwanihewa/D2Diff) |
-| Does a report describe real changes or copy prior findings? | [RIHA](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/83) → [STRIVE](https://arxiv.org/abs/2608.24237) → [RACE](https://arxiv.org/abs/2612.19564) |
-| How do fewer sampling steps affect reconstruction error? | [DDIM](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/409) → [Flow Matching](https://arxiv.org/abs/2210.02747) → [LIST](https://github.com/Dugehude/LIST) |
-| How can video editing preserve identity through cuts? | [ControlNet](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/245) → [FadeMem](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/915) → [MoviEdit](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/922) |
+![Reading paths for MRI, longitudinal reports, flow matching and video generation](figures/routes.svg)
+
+**Does a synthesized MRI sequence preserve small lesions?**<br>
+[Regression baseline](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/403) → [DiffM4RI](https://github.com/27yw/DiffM4RI) → [D2Diff](https://github.com/sanuwanihewa/D2Diff)
+
+**Does a report describe real changes or copy prior findings?**<br>
+[RIHA](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/83) → [STRIVE](https://arxiv.org/abs/2608.24237) → [RACE](https://arxiv.org/abs/2612.19564)
+
+**How do fewer sampling steps affect reconstruction error?**<br>
+[DDIM](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/409) → [Flow Matching](https://arxiv.org/abs/2210.02747) → [LIST](https://github.com/Dugehude/LIST)
+
+**How can video editing preserve identity through cuts?**<br>
+[ControlNet](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/245) → [FadeMem](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/915) → [MoviEdit](https://fire-work-creator.github.io/Awesome-Generative-AI-Research/#record/922)
 
 ## Find code and data
 

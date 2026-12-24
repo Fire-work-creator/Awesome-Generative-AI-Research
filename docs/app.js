@@ -218,12 +218,17 @@ $('paths').innerHTML = paths.map(([title,question],i) =>
   '<button class="path" data-path="' + i + '"><img loading="lazy" alt="" src="assets/route-' + i +
   '.svg"><small>0' + (i+1) + '</small><strong>' + title + '</strong><span>' + question +
   '</span>' + icon('next') + '</button>').join('');
+const compact = matchMedia('(max-width:640px)');
+compact.addEventListener('change', () => {
+  if ($('charts').firstElementChild.getAttribute('aria-pressed') === 'true') chart(0);
+});
 function chart(i) {
   const [title,name,note] = charts[i];
-  const url = 'figures/' + name + '.svg';
+  const url = 'figures/' + name + '.svg?v=2';
   $('chart').classList.remove('zoom');
   $('chart').parentNode.scrollLeft = 0;
-  $('chart').src = $('download').href = $('expand').href = url;
+  $('download').href = $('expand').href = url;
+  $('chart').src = name === 'routes' && compact.matches ? 'figures/routes-mobile.svg?v=2' : url;
   $('chart').alt = title + '。' + note;
   $('caption').textContent = note;
   [...$('charts').children].forEach((b,j) => b.setAttribute('aria-pressed', i === j));
@@ -231,12 +236,15 @@ function chart(i) {
 charts.forEach(([title],i) => {
   const b = document.createElement('button');
   b.textContent = title;
-  b.onclick = () => chart(i);
+  b.onclick = () => {
+    chart(i);
+    history.replaceState(null,'','#stats?chart=' + charts[i][1]);
+  };
   $('charts').append(b);
 });
 chart(0);
 $('chart').onclick = () => {
-  if (matchMedia('(max-width:640px)').matches) $('chart').classList.toggle('zoom');
+  if (compact.matches && !$('chart').src.includes('routes-mobile')) $('chart').classList.toggle('zoom');
 };
 function placeholder() {
   $('search').placeholder = innerWidth < 380 ? '搜索论文、作者或 #编号' : '搜索论文、研究者、数据集或 #编号';
@@ -251,17 +259,19 @@ function breakdown(title, key, labels, limit) {
     return {value,counts,total:counts[0]+counts[1]};
   });
   if (key !== 'year') rows.sort((a,b) => b.total - a.total);
-  const table = document.createElement('table');
-  table.innerHTML = '<thead><tr><th>' + title + '</th><th>文献</th><th>活动</th><th>合计</th></tr></thead><tbody>' +
-    rows.slice(0,limit).map(({value,counts,total}) => '<tr><th scope="row">' + esc(value) + '</th>' +
-    counts.map((n,i) => '<td><button data-filter="' + esc(value) + '" data-type="' +
-      (i ? 'events' : 'papers') + '">' + n + '</button></td>').join('') +
-    '<td>' + total + '</td></tr>').join('') + '</tbody>';
-  table.onclick = e => {
+  const block = document.createElement('section');
+  const max = Math.max(1, ...rows.map(r => r.total));
+  block.innerHTML = '<h3>' + title + '</h3>' + rows.slice(0,limit).map(({value,counts,total}) =>
+    '<div class="frequency"><strong>' + esc(value) + '</strong>' +
+    '<div class="meter" aria-hidden="true">' + counts.map(n => '<i style="width:' + n*100/max + '%"></i>').join('') + '</div>' +
+    counts.map((n,i) => '<button data-filter="' + esc(value) + '" data-type="' +
+      (i ? 'events' : 'papers') + '">' + (i ? '活动 ' : '文献 ') + n + '</button>').join('') +
+    '<span>共 ' + total + '</span></div>').join('');
+  block.onclick = e => {
     const b = e.target.closest('button');
     if (b) enter({[key]:b.dataset.filter, type:b.dataset.type || 'all'});
   };
-  $('tables').append(table);
+  $('tables').append(block);
 }
 $('breakdown').ontoggle = () => {
   if (!$('breakdown').open || $('tables').childElementCount) return;
@@ -334,7 +344,11 @@ function route() {
     panel(filters.some(k => state[k]));
     render();
     $('library').scrollIntoView();
-  } else if (['stats','routes','top'].includes(key)) $(key).scrollIntoView();
+  } else if (key === 'stats') {
+    const wanted = new URLSearchParams(query).get('chart');
+    chart(Math.max(0, charts.findIndex(c => c[1] === wanted)));
+    $('stats').scrollIntoView();
+  } else if (['routes','top'].includes(key)) $(key).scrollIntoView();
 }
 window.addEventListener('hashchange', route);
 render();

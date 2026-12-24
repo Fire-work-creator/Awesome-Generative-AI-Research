@@ -7,10 +7,10 @@
   <meta name="description" content="检索生成式 AI 的论文、会议活动、研究者和实验室。沿脑 MRI、纵向报告、扩散与流匹配及可控视频四条路线阅读，筛选代码与数据链接。">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="assets/mark.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
   <script defer src="catalog.js"></script>
-  <script defer src="model.js"></script>
-  <script defer src="app.js"></script>
+  <script defer src="model.js?v=2"></script>
+  <script defer src="app.js?v=2"></script>
 </head>
 <body id="top">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -34,7 +34,7 @@
   <div class="wrap bar">
     <a class="brand" href="#top"><img src="assets/mark.svg" width="33" height="33" alt="">GenAI Atlas</a>
     <nav id="nav" aria-label="主导航">
-      <a href="#library">资源库</a><a href="#routes">阅读路线</a><a href="#stats">数据概览</a>
+      <a href="#library">资源库</a><a href="#routes">阅读路线</a><a href="#stats">研究图解</a>
       <button id="saved">我的收藏</button>
     </nav>
     <div class="tools">
@@ -97,10 +97,10 @@
   </section>
   <section id="stats" class="wrap">
     <div class="section-head">
-      <h2>数据概览</h2>
+      <h2>研究图解</h2>
       <a id="download" download><svg><use href="#i-download"/></svg>下载 SVG</a>
     </div>
-    <div id="charts"></div>
+    <div id="charts" aria-label="选择图解"></div>
     <figure><div><img id="chart" loading="lazy" alt=""></div><figcaption id="caption"></figcaption></figure>
     <a id="expand" target="_blank" rel="noopener">查看原图 <svg><use href="#i-out"/></svg></a>
     <details id="breakdown">
